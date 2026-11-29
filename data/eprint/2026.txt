@@ -1,3 +1,5 @@
+Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;none;;;2026-11-27;;;post-quantum,security
+A Taxonomy of Invalid Cryptanalytic Attacks with Application to Chen et al.'s Synchronized CLAS;;;Zhiyuan Sui, Maoning Wang, Yujiao Sun, Fagen Li;;;2026/3080;;;none;;;2026-11-27;;;security
 HCENC: How to Design an Efficient Committing Beyond-Birthday-Bound Accordion from a Block Cipher with n-Bit Blocks and Keys;;;Roberto Avanzi;;;2026/3078;;;none;;;2026-11-27;;;formal,security
 Near-n-Bit Preimage and Second-Preimage Security of the JH Mode;;;Changlun Li, Hongli Li, Yijun Yuan, Fengmei Liu, Shanwen Wang, Honggang Hu;;;2026/3071;;;none;;;2026-11-27;;;formal
 Faulting the Proof: Key Recovery Attacks on MQOM, SDitH and FAEST;;;Mohamed Abdelmonem, Håvard Raddum;;;2026/3064;;;none;;;2026-11-26;;;post-quantum,proofs/zk-protocols

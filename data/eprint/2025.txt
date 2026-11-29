@@ -510,7 +510,7 @@ Universally Composable On-Chain Quadratic Voting for Liquid Democracy;;;Lyudmila
 POBA: Privacy-Preserving Operator-Side Bookkeeping and Analytics;;;Dennis Faut, Valerie Fetzer, Jörn Müller-Quade, Markus Raiber, Andy Rupp;;;2025/801;;;none;;;2025-05-05;;;security
 Comparing classical and quantum conditional disclosure of secrets;;;Uma Girish, Alex May, Leo Orshansky, Chris Waddell;;;2025/800;;;none;;;2025-05-05;;;proofs
 Formal Analysis of Multi-Device Group Messaging in WhatsApp;;;Martin R. Albrecht, Benjamin Dowling, Daniel Jones;;;2025/794;;;none;;;2025-05-04;;;formal
-Identity-Based Ring Signature from Quantum Token;;;Nabanita Chakraborty, Ratna Dutta;;;2025/788;;;none;;;2025-05-03;;;formal,proofs/applications,proofs/zk-protocols,security
+Identity-Based Ring Signature from Quantum Token;;;Nabanita Chakraborty, Ratna Dutta;;;2025/788;;;none;;;2025-05-03;;;post-quantum,proofs/applications,proofs/zk-protocols
 Preprocessing for Life: Dishonest-Majority MPC with a Trusted or Untrusted Dealer;;;Elette Boyle, Niv Gilboa, Matan Hamilis, Yuval Ishai, Ariel Nof;;;2025/787;;;none;;;2025-05-03;;;proofs/iop
 Amplifying Randomized Encodings & Applications;;;Pouria Fallahpour, Alex B. Grilo, Garazi Muguruza, Mahshid Riahinia;;;2025/778;;;none;;;2025-04-30;;;proofs/zk-protocols
 Seamless Switching Between PBS and WoPBS for Scalable TFHE;;;Rostin Shokri, Nektarios Georgios Tsoutsos;;;2025/777;;;none;;;2025-04-30;;;security
