@@ -1,3 +1,7 @@
+Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography;;;William Gay, Fernando Granha Jeronimo;;;2611.37771;;;none;;;2026-11-27;;;proofs/iop
+Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools;;;Md Nazrul Huda Shanto, Paritosh Ramanan;;;2611.36609;;;https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs;;;2026-11-26;;;proofs
+Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs;;;Sabrina Tabassum, Hassan Jameel Asghar;;;2611.35549;;;none;;;2026-11-26;;;proofs/pcs
+Tailor: Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems;;;Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Brandon Reagen;;;2611.35448;;;none;;;2026-11-26;;;proofs
 Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;none;;;2026-11-25;;;post-quantum,proofs/applications,proofs/snark/hash,proofs/snark/lattice
 FlashProve-Next: Verifiable Inference for Production LLM APIs;;;Liang Song;;;2611.33741;;;https://github.com/s-JoL/FlashProve-Next;;;2026-11-25;;;formal,proofs/applications
 Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;none;;;2026-11-25;;;post-quantum,security
