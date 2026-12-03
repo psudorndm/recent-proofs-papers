@@ -1,3 +1,13 @@
+Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls;;;Ridwan Amure, Precious Sanni;;;2612.03586;;;https://github.com/instabaines/semantic-firewall-mcp;;;2026-12-02;;;formal
+Verifiable Differential Privacy for Secure Aggregation in Malicious Settings;;;Fuyi Wang, Jiahuai Mao, Wei Song;;;2612.01647;;;none;;;2026-12-01;;;proofs/iop,security
+Proof of Consent;;;David Schmid, Mihael Liskij, François Hublet, David Basin;;;2612.01463;;;none;;;2026-12-01;;;formal
+zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights;;;Tomer Solberg;;;2612.01392;;;none;;;2026-12-01;;;proofs/zk-protocols,security
+Canopy: Automatic Symbolic Verification for Large-Scale Security Protocols;;;Ziyu Mao, Minghao Li, Daqian Ding, Xudong Sun, Yiming Qiu;;;2612.01099;;;none;;;2026-12-01;;;formal
+Verifiable Tabular Foundation Models;;;Ulrich Aïvodji, Léo Gagnon, Marc-Olivier Killijian, Louis Tremblay Thibault;;;2612.00649;;;none;;;2026-12-01;;;proofs/snark
+Trust and Verification in the New Data Economy;;;Pablo D. Azar, Shafi Goldwasser, Ankur Moitra, Juan C. Perdomo;;;2612.00331;;;none;;;2026-11-30;;;proofs
+Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks;;;Ari Karchmer;;;2612.00105;;;none;;;2026-11-30;;;proofs
+ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems;;;Sen Deng, Zhibo Liu, Yuanyuan Yuan, Zheng Zhang, Shuai Wang;;;2611.39602;;;none;;;2026-11-29;;;proofs/applications,proofs/snark
+Fast-Encodable Locally Testable Codes for Collective Data Availability Sampling;;;Zihao Zhang, Kexi Huang, Jiaheng Zhang, Sihuang Hu;;;2611.39309;;;none;;;2026-11-29;;;security
 Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography;;;William Gay, Fernando Granha Jeronimo;;;2611.37771;;;none;;;2026-11-27;;;proofs/iop
 Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools;;;Md Nazrul Huda Shanto, Paritosh Ramanan;;;2611.36609;;;https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs;;;2026-11-26;;;proofs
 Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs;;;Sabrina Tabassum, Hassan Jameel Asghar;;;2611.35549;;;none;;;2026-11-26;;;proofs/pcs
@@ -37,6 +47,7 @@ STEALTH: Steganographic Text Encoding Agnostic to Low-Level Tensor Hardware;;;Wi
 Batch, Pack, and Prove: More Efficient Verifiable Computation for CKKS;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2611.16922;;;none;;;2026-11-12;;;proofs/pcs,proofs/snark
 Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff;;;Andreas Sendros, Nikolaos Pavlidis, Vasilios Perifanis, Pavlos S. Efraimidis;;;2611.16065;;;none;;;2026-11-11;;;proofs/applications
 VRMaaS: Verifiable Reward-Model-as-a-Service for Trustworthy LLM Alignment;;;Guofu Liao, Hailang Xi, Taotao Wang, Shengli Zhang, Rongcheng Tu, Hao Liao;;;2611.14984;;;none;;;2026-11-11;;;proofs
+Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs;;;Yugesh Sarikonda;;;2612.02471;;;https://github.com/yugeshsarikonda/mathai-false-lean-reports;;;2026-11-10;;;proofs
 Incrementally Verifiable Oracle Aided Computation;;;Shafi Goldwasser, Yael Kalai;;;2611.14698;;;none;;;2026-11-10;;;post-quantum,proofs/snark/lattice
 Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models;;;Tomer Solberg;;;2611.14083;;;https://github.com/moonmath-ai/Sable;;;2026-11-10;;;proofs/iop/code,proofs/iop/hash,proofs/pcs/code,proofs/pcs/hash,security
 Curriculum proof repair with learned counterexamples;;;Yuechun Sun, Jun Yang, Kexin Pei;;;2611.13627;;;none;;;2026-11-10;;;formal
