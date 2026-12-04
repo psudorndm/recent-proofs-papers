@@ -1,5 +1,8 @@
+Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem;;;Alper Cakan, Dakshita Khurana, Kabir Tomer;;;2612.06198;;;none;;;2026-12-03;;;post-quantum,security
+Who Checks the Model Checkers: Hardened Testing of TLA+ Tools;;;Igor Konnov;;;2612.06013;;;none;;;2026-12-03;;;formal
+Enacting Authenticated-OCI in WPA2, can you KRACK?;;;Anand Agrawal, Ashlin Chirakkal, Urbi Chatterjee, Sudipta Chattopadhyay, Jianying Zhou, Rajib Ranjan Maiti;;;2612.05034;;;none;;;2026-12-03;;;formal
 Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls;;;Ridwan Amure, Precious Sanni;;;2612.03586;;;https://github.com/instabaines/semantic-firewall-mcp;;;2026-12-02;;;formal
-Verifiable Differential Privacy for Secure Aggregation in Malicious Settings;;;Fuyi Wang, Jiahuai Mao, Wei Song;;;2612.01647;;;none;;;2026-12-01;;;proofs/iop,security
+Verifiable Differential Privacy for Secure Aggregation in Malicious Settings;;;Fuyi Wang, Jiahuai Mao, Yuxin Cao, Wei Song, Chao Chen, Kok-Leong Ong;;;2612.01647;;;none;;;2026-12-01;;;proofs/iop,security
 Proof of Consent;;;David Schmid, Mihael Liskij, François Hublet, David Basin;;;2612.01463;;;none;;;2026-12-01;;;formal
 zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights;;;Tomer Solberg;;;2612.01392;;;none;;;2026-12-01;;;proofs/zk-protocols,security
 Canopy: Automatic Symbolic Verification for Large-Scale Security Protocols;;;Ziyu Mao, Minghao Li, Daqian Ding, Xudong Sun, Yiming Qiu;;;2612.01099;;;none;;;2026-12-01;;;formal

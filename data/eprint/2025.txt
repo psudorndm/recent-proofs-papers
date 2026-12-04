@@ -132,7 +132,7 @@ ALFOMs and the Moirai: Quantifying the Performance/Security Tradeoff for ZK-frie
 UPPR: Universal Privacy-Preserving Revocation;;;Leandro Rometsch, Philipp-Florens Lehwalder, Anh-Tu Hoang, Dominik Kaaser, Stefan Schulte;;;2025/1919;;;none;;;2025-10-14;;;proofs/applications
 Graeffe-Based Attacks on Poseidon and NTT Lower Bounds;;;Ziyu Zhao, Antonio Sanso, Giuseppe Vitto, Jintai Ding;;;2025/1916;;;none;;;2025-10-14;;;proofs
 Unambiguous SNARGs for P from LWE with Applications to PPAD Hardness;;;Liyan Chen, Cody Freitag, Zhengzhong Jin, Daniel Wichs;;;2025/1913;;;none;;;2025-10-13;;;post-quantum,proofs/snark/lattice
-Quasar: Sublinear Multi-Cast Commitment Mixing in Recursive Accumulation;;;Tianyu Zheng, Shang Gao, Sherman S. M. Chow, Yu Guo, Bin Xiao;;;2025/1912;;;none;;;2025-10-13;;;post-quantum,proofs/pcs,proofs/snark
+Syzygy: Single Multilinear Commitment Merging in Recursive Accumulation;;;Tianyu Zheng, Shang Gao, Sherman S. M. Chow, Yu Guo, Bin Xiao;;;2025/1912;;;none;;;2025-10-13;;;post-quantum,proofs/pcs,proofs/snark
 Symphony: Scalable SNARKs in the Random Oracle Model from Lattice-Based High-Arity Folding;;;Binyi Chen;;;2025/1905;;;none;;;2025-10-12;;;post-quantum,proofs/snark/hash,proofs/snark/lattice,proofs/zk-protocols/hash,proofs/zk-protocols/lattice,security
 Serval: Slack-Free ℓ2-Sound Polynomial Commitments from Lattices;;;Lizhen Zhang, Sherman S. M. Chow, Shang Gao, Bin Xiao;;;2025/1903;;;none;;;2025-10-12;;;post-quantum,proofs/pcs/lattice,proofs/snark/lattice
 Towards formal verification and corrupted setup security for the SwissPost voting system;;;Sevdenur Baloglu, Sergiu Bursuc, Reynaldo Gil-Pons, Sjouke Mauw;;;2025/1901;;;none;;;2025-10-11;;;formal,proofs/applications
@@ -282,7 +282,7 @@ Tight Bounds on Uniform-Challenge Reductions from Sigma Protocols;;;Iftach Haitn
 UC-Security of the ZK-NR Protocol under Contextual Entropy Constraints: A Composable Zero-Knowledge Attestation Framework;;;MINKA MI NGUIDJOI Thierry Emmanuel;;;2025/1529;;;none;;;2025-08-26;;;post-quantum,proofs,security
 Trustless Delegation of Vector Commitment Construction in Resource-Constrained Settings;;;Parisa Hassanizadeh, Shahriar Ebrahimi, Stefan Dziembowski, Janusz Szczepanski;;;2025/1528;;;https://github.com/zero-savvy/proven-view;;;2025-08-26;;;proofs/snark
 Universally Composable Transaction Order Fairness: Refined Definitions and Adaptive Security;;;Michele Ciampi, Aggelos Kiayias, Yu Shen;;;2025/1527;;;none;;;2025-08-26;;;security
-Constant-Size Inner Product Arguments for Group-Scalar Relations, Dynamic Threshold VRFs, and More;;;Omid Mir, Octavio Perez-Kempner, Sebastian Ramacher, Daniel Slamanig;;;2025/1522;;;none;;;2025-08-25;;;proofs/pcs/group,proofs/snark/group,security
+Constant-Size Inner-Product Arguments for Group-Scalar Relations and Their Applications;;;Omid Mir, Octavio Perez-Kempner, Sebastian Ramacher, Daniel Slamanig;;;2025/1522;;;none;;;2025-08-25;;;proofs/pcs/group,proofs/snark/group,security
 Universally Composable Subversion-Resilient Authenticated Key Exchange;;;Jiahao Liu, Yi Wang, Rongmao Chen, Xinyi Huang, Jinshu Su, Moti Yung;;;2025/1521;;;none;;;2025-08-25;;;security
 DAWN: Smaller and Faster NTRU Encryption via Double Encoding;;;Yijian Liu, Yu Zhang, Xianhui Lu, Yao Cheng, Yongjian Yin;;;2025/1520;;;none;;;2025-08-25;;;post-quantum,security
 Does the UC-Security Notion for PAKE Imply Game-Based Security?;;;Jiayu Xu;;;2025/1519;;;none;;;2025-08-24;;;security
@@ -302,7 +302,7 @@ Time-Space Trade-Offs for Sumcheck;;;Anubhav Baweja, Alessandro Chiesa, Elisabet
 NTWR Prime - redundant security based on NTRU Prime and LWR problems;;;Jakub Mielczarek, Małgorzata Zajęcka;;;2025/1471;;;none;;;2025-08-13;;;post-quantum,security
 Revisiting Adaptively Secure IBE from Lattices with Smaller Modulus: A Conceptually Simple Framework with Low Overhead;;;Weidan Ji, Zhedong Wang, Lin Lyu, Dawu Gu;;;2025/1466;;;none;;;2025-08-12;;;post-quantum,security
 Leakage-Resilient Circuits against $\mathsf{NC^1}$, Revisited;;;Yuyu Wang;;;2025/1463;;;none;;;2025-08-12;;;proofs/zk-protocols
-INKE: Isogeny-Based PKE Using Intermediate Curves;;;Hyeonhak Kim, Won Kim, Changmin Lee, Suhri Kim, Seokhie Hong, Sangjin Lee;;;2025/1458;;;none;;;2025-08-12;;;post-quantum,security
+INKE: An Intermediate-Curve Variant of POKE with AIM-Based IND-CPA Security;;;Hyeonhak Kim, Won Kim, Changmin Lee, Suhri Kim, Seokhie Hong, Sangjin Lee;;;2025/1458;;;none;;;2025-08-12;;;post-quantum,security
 Provably Memory-Hard Proofs of Work With Memory-Easy Verification;;;Jeremiah Blocki, Nathan Smearsoll;;;2025/1456;;;none;;;2025-08-11;;;security
 Automated Verification of Proofs in the Universal Composability Framework with Markov Decision Processes;;;Maxim Jourenko, Marcus Völker;;;2025/1454;;;none;;;2025-08-11;;;formal,security
 Password-Hardened Encryption Revisited;;;Ruben Baecker, Paul Gerhart, Dominique Schröder;;;2025/1453;;;none;;;2025-08-11;;;security
@@ -391,7 +391,7 @@ May the Force $\textit{not}$ Be with you: Brute-Force Resistant Biometric Authen
 Generic Construction of Threshold Ring Signatures and Lattice-based Instantiations;;;Hao Lin, Mingqiang Wang, Weiqiang Wen, Shi-Feng Sun, Kaitai Liang;;;2025/1205;;;none;;;2025-06-27;;;post-quantum,proofs,security
 t-Probing (In-)Security - Pitfalls on Noise Assumptions;;;Dina Hesse, Jakob Feldtkeller, Tim Güneysu, Julius Hermelink, Georg Land, Markus Krausz, Jan Richter-Brockmann;;;2025/1202;;;none;;;2025-06-27;;;post-quantum,security
 Private coins extension with verifiable encryption;;;Oleg Fomenko;;;2025/1194;;;none;;;2025-06-26;;;proofs/applications,proofs/zk-protocols
-Non-Homomorphic Key Blinding from Symmetric Primitives;;;Thomas Bellebaum;;;2025/1193;;;none;;;2025-06-26;;;proofs,security
+Non-Homomorphic Key Blinding from Symmetric Primitives;;;Thomas Bellebaum, Markus Bever;;;2025/1193;;;none;;;2025-06-26;;;post-quantum,proofs,security
 Ligerito: A Small and Concretely Fast Polynomial Commitment Scheme;;;Andrija Novakovic, Guillermo Angeris;;;2025/1187;;;none;;;2025-06-24;;;proofs/pcs/code,proofs/pcs/hash
 zkGPT: An Efficient Non-interactive Zero-knowledge Proof Framework for LLM Inference;;;Wenjie Qu, Yijun Sun, Xuanming Liu, Tao Lu, Yanpei Guo, Kai Chen, Jiaheng Zhang;;;2025/1184;;;none;;;2025-06-24;;;proofs/applications,proofs/zk-protocols
 A Tale of Two Worlds, a Formal Story of WireGuard Hybridization;;;Pascal Lafourcade, Dhekra Mahmoud, Sylvain Ruhault, Abdul Rahman Taleb;;;2025/1179;;;none;;;2025-06-23;;;formal,post-quantum

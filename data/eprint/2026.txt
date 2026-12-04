@@ -1,3 +1,10 @@
+Dynamic Distributed Key Generation for Schnorr-based Threshold Signatures;;;Will Wang, Syh-Yuan Tan, Ryan Chow, Chanson Chan, Martin Zhao;;;2026/3125;;;none;;;2026-11-30;;;security
+Witness Encryption from Merkle Puzzles;;;Ziyi Guan, Eylon Yogev;;;2026/3124;;;none;;;2026-11-30;;;security
+The planted vector of the improved low-density lattice is almost never shortest above density $1/c_0'$: the converse of the Coster–Joux–LaMacchia–Odlyzko–Schnorr–Stern theorem;;;Attia Ahmed;;;2026/3117;;;https://github.com/Attia-Ahmed/cjloss;;;2026-11-29;;;formal
+A Security Model for RSA Blinded-Key Signatures: Simulation, owner-key protection, and preservation of the underlying RSA problems;;;Lucas C. Ferreira;;;2026/3115;;;none;;;2026-11-29;;;security
+Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures;;;Zhaohui Cheng, Bo Dan, Kaixin Xiong;;;2026/3112;;;none;;;2026-11-29;;;post-quantum,security
+ML-KEM’s Failure Probability is Tiny, Provably;;;Damien Stehlé;;;2026/3104;;;none;;;2026-11-28;;;formal,post-quantum,security
+Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs;;;Dung Bui, Francesco Migliaro;;;2026/3103;;;none;;;2026-11-28;;;post-quantum,proofs/zk-protocols/code,proofs/zk-protocols/hash,security
 Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;none;;;2026-11-27;;;post-quantum,security
 A Taxonomy of Invalid Cryptanalytic Attacks with Application to Chen et al.'s Synchronized CLAS;;;Zhiyuan Sui, Maoning Wang, Yujiao Sun, Fagen Li;;;2026/3080;;;none;;;2026-11-27;;;security
 HCENC: How to Design an Efficient Committing Beyond-Birthday-Bound Accordion from a Block Cipher with n-Bit Blocks and Keys;;;Roberto Avanzi;;;2026/3078;;;none;;;2026-11-27;;;formal,security
@@ -49,7 +56,7 @@ Six Passes Are Enough: Security Proofs for NIST AES Key Wrap;;;Yuwen Zhou;;;2026
 Sparse-zkVC: Sparsity-Aware R1CS Synthesis for Zero-Knowledge Proofs of Sparse LLM Inference;;;yanzhe cheng, Luxing Yang, Wei Ren;;;2026/2907;;;none;;;2026-11-16;;;proofs/snark
 Bounds of Falcon's Fast Fourier Sampler with Fixed-Point Arithmetic;;;Vincent Hwang;;;2026/2902;;;none;;;2026-11-15;;;formal,post-quantum
 LEASH: When LaBRADOR’s Guarantees Go Astray;;;Xiang Wang, Ji Xiang;;;2026/2898;;;none;;;2026-11-15;;;post-quantum,proofs/snark/lattice
-BMuSig-L: Blind Multi-Signature from Lattice;;;Anirban Chakraborty, Mriganka Dey, Nikita Dey, Avijit Dutta, Subhabrata Samajder;;;2026/2894;;;none;;;2026-11-14;;;post-quantum,proofs/zk-protocols/group,proofs/zk-protocols/lattice,security
+BMuSig-L: Blind Multi-Signature from Lattice;;;Anirban Chakrabarti, Mriganka Dey, Nikita Dey, Avijit Dutta, Subhabrata Samajder;;;2026/2894;;;none;;;2026-11-14;;;post-quantum,proofs/zk-protocols/group,proofs/zk-protocols/lattice,security
 Sum-Checking SmallWood: Smaller Hash-Based Zero-Knowledge Arguments;;;Thibauld Feneuil, Killian Provin, Matthieu Rivain;;;2026/2880;;;none;;;2026-11-12;;;post-quantum,proofs/iop/hash,proofs/iop/lattice,proofs/pcs/hash,proofs/pcs/lattice,proofs/snark/hash,proofs/snark/lattice,proofs/zk-protocols/hash,proofs/zk-protocols/lattice
 Batch, Pack, and Prove: More Efficient Verifiable Computation for CKKS;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2026/2878;;;none;;;2026-11-12;;;proofs/pcs,proofs/snark
 Toward Eﬃcient Post-Quantum Bitcoin Bridges;;;Stephen Duan, Vanhger Pham, Blake Hou, Ethan Zhu, Jingping Yin;;;2026/2877;;;none;;;2026-11-12;;;post-quantum,proofs/iop/group,proofs/iop/hash,proofs/snark/group,proofs/snark/hash
@@ -61,6 +68,7 @@ Revisiting Fiat-Shamir NIZKPs and Signatures from Seed-Friendly Sigma Protocols;
 A New Class of PRFs and Efficient VRFs from Isogeny-based Group Actions;;;Junbo Yang, Willy Susilo, Dung Hoang Duong, Partha Sarathi Roy, Yannan Li, Kazuhide Fukushima, Shinsaku Kiyomoto;;;2026/2856;;;none;;;2026-11-10;;;post-quantum,security
 ASCENT: Algebraic Structured Compilation of Exact Norms for Succinct Lattice Proofs;;;Lizhen Zhang, Shang Gao, Bin Xiao;;;2026/2853;;;none;;;2026-11-10;;;proofs/iop/lattice,proofs/snark/lattice
 Adaptively Secure (Threshold) Batched IBE from Static Assumptions;;;Sourav Das, Pratish Datta, Aditi Partap, Swagata Sasmal;;;2026/2843;;;none;;;2026-11-09;;;security
+Twisted Towers: Fully Costed Special Tower NFS Attacks on BLS12-381 and BN254;;;Gautam Botrel;;;2026/2831;;;none;;;2026-11-08;;;formal
 Incrementally Verifiable Oracle Aided Computation;;;Shafi Goldwasser, Yael Tauman Kalai;;;2026/2824;;;none;;;2026-11-08;;;post-quantum,proofs/snark/lattice
 Revisiting the Security of OleF, t-OleF, and OlÆF;;;Tingting Guo, Peng Wang, Shuping Mao, Yan Jia, Jiadong Han;;;2026/2823;;;none;;;2026-11-08;;;security
 How to Revoke Users in Encryption Schemes?;;;Sanjam Garg, Dimitris Kolonelos, Benjamin Ostrovsky, Guru-Vamsi Policharla;;;2026/2819;;;none;;;2026-11-07;;;proofs,security
@@ -198,7 +206,7 @@ Simple Extremely Lossy Functions from Small-Exponent Hashing;;;Damiano Abram, Ag
 On the Instantiability of the Fujisaki–Okamoto Transform for Trapdoor Functions;;;Carter Luck, Xinyu Mao, Adam O'Neill;;;2026/2365;;;none;;;2026-10-05;;;post-quantum,security
 The Power of Permutable PRPs: Towards Trapdoor Permutations with Full Key and Message Domains;;;Shany Ben-David, Eylon Yogev;;;2026/2333;;;none;;;2026-10-04;;;security
 Enhancing One-Way to Hiding Theorems with Amplitude Amplification;;;Bohang Chen, Shuai Han, Geng Wang, Xinyi Huang;;;2026/2331;;;none;;;2026-10-04;;;post-quantum,security
-Ziren: Succinct Arguments for MIPS32 Execution;;;Stephen Duan, Jingping Yin, Blake Hou, Vanhger Pham, Ethan Zhu, Ming Guo;;;2026/2330;;;none;;;2026-10-04;;;formal,proofs/iop/hash,proofs/snark/hash,proofs/zkvm
+Ziren: Succinct Arguments for MIPS32 Execution;;;Stephen Duan, Jingping Yin, Blake Hou, Vanhger Pham, Ethan Zhu, Ming Guo;;;2026/2330;;;none;;;2026-10-04;;;proofs/iop/hash,proofs/snark/hash,proofs/zkvm
 It Takes Two: Proofs of Work for Fiat–Shamir;;;Benedikt Bünz, Jessica Chen, Ziyi Guan;;;2026/2326;;;none;;;2026-10-03;;;security
 Indistinguishability Lifting for Keyed Oracles, Compressed Ideal Cipher, and More Applications;;;Ritam Bhaumik, Yu-Hsuan Huang;;;2026/2324;;;none;;;2026-10-03;;;post-quantum,security
 Understanding Sigma Protocols via MPC-in-the-Head;;;Haiyang Xue;;;2026/2322;;;none;;;2026-10-03;;;proofs/zk-protocols/group
@@ -386,7 +394,7 @@ Faster Post-Quantum zkSNARK Provers Using the LCH Polynomial Basis;;;Mohammadtag
 EA Codes Approaching Singleton Bound (with Application to Field-Agnostic SNARKs);;;Chongrong Li, Runtian Xu, Yun Li, Michael Dong, Alan Li, Yu Yu, Yuncong Hu;;;2026/1782;;;none;;;2026-08-23;;;proofs/iop/code,proofs/iop/hash,proofs/pcs/code,proofs/pcs/hash,proofs/snark/code,proofs/snark/hash
 Cofactor-torsion attacks on hinted scalar multiplications in SNARK circuits;;;Youssef El Housni;;;2026/1776;;;none;;;2026-08-22;;;proofs/snark/group,proofs/snark/lattice
 A Note on the Security Proof of SQIsign;;;Maher Mamah, David Jao;;;2026/1775;;;none;;;2026-08-22;;;post-quantum,proofs,security
-Enforcing Winner-Only Disclosure: Verifiable Tally Hiding for Weighted DAO Governance;;;Jiayu Li, Gongli Li;;;2026/1773;;;none;;;2026-08-22;;;proofs
+Enforced Winner-Only Disclosure: Verifiable Threshold Decisions for Weighted On-Chain Governance;;;Jiayu Li, Gongli Li;;;2026/1773;;;none;;;2026-08-22;;;proofs/snark/group,security
 Pilaf: Fully Tight Two-Round Threshold Signatures with Adaptive Corruptions;;;Chen Qian, Xingyu Zhao, Hao Cheng, Zengpeng Li, Puwen Wei, Quan Yuan;;;2026/1762;;;none;;;2026-08-21;;;security
 Lightweight Lattice-based Single-Party Public-Key Authenticated Key Exchange;;;Alex Aïdan, Sébastien Canard, Emmanuel Fouotsa, Nyiang Melchisedech Mbeng;;;2026/1761;;;none;;;2026-08-21;;;post-quantum,security
 $\textsf{Sluice}$: Prove-Phase Bounded-Memory Groth16 via Read-Write Streaming;;;Kyeongtae Lee, Jihye Kim, Hyunok Oh;;;2026/1758;;;none;;;2026-08-21;;;proofs/snark/group

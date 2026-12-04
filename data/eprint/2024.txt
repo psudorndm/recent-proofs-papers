@@ -294,6 +294,7 @@ What Have SNARGs Ever Done for FHE?;;;Michael Walter;;;2024/1207;;;none;;;2024-0
 Preservation of Speculative Constant-Time by Compilation;;;Santiago Arranz Olmos, Gilles Barthe, Lionel Blatter, Benjamin Grégoire, Vincent Laporte;;;2024/1203;;;none;;;2024-07-25;;;formal
 Prover - Toward More Efficient Formal Verification of Masking in Probing Model;;;Feng Zhou, Hua Chen, Limin Fan;;;2024/1202;;;none;;;2024-07-25;;;formal
 STORM — Small Table Oriented Redundancy-based SCA Mitigation for AES;;;Yaacov Belenky, Hennadii Chernyshchyk, Oleg Karavaev, Oleh Maksymenko, Valery Teper, Daria Ryzhkova, Itamar Levi, Osnat Keren, Yury Kreimer;;;2024/1187;;;none;;;2024-07-23;;;security
+MATTER: a Large Tweakable Block Cipher with Inexpensive Authentication from the ASCON Permutation;;;Roberto Avanzi, Orr Dunkelman, Kazuhiko Minematsu, Shibam Ghosh, Tolga Yalcin;;;2024/1186;;;none;;;2024-07-23;;;post-quantum,security
 Erebor and Durian: Full Anonymous Ring Signatures from Quaternions and Isogenies;;;Giacomo Borin, Yi-Fu Lai, Antonin Leroux;;;2024/1185;;;none;;;2024-07-23;;;post-quantum,proofs
 AQQUA: Augmenting Quisquis with Auditability;;;George Papadoulis, Danai Balla, Panagiotis Grontas, Aris Pagourtzis;;;2024/1181;;;none;;;2024-07-22;;;proofs,security
 AVeCQ: Anonymous Verifiable Crowdsourcing with Worker Qualities;;;Vlasis Koutsos, Sankarshan Damle, Dimitrios Papadopoulos, Sujit Gujar, Dimitris Chatzopoulos;;;2024/1175;;;none;;;2024-07-20;;;proofs/applications
