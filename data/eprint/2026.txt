@@ -1,3 +1,8 @@
+Loki: Updatable Anonymous Credentials from Dynamic zkSNARKs;;;Zhongjing Wei, Charalampos Papamanthou, Alin Tomescu, Yupeng Zhang;;;2026/3160;;;none;;;2026-12-01;;;proofs/applications,proofs/snark/group
+Exact multiplicative complexity of multi-operand addition and bit heaps;;;Ido Rosenbaum;;;2026/3158;;;none;;;2026-12-01;;;formal,proofs
+Are Two Nonlinear Components Enough: Frobenius-Exponent Parameterization and the Algebraic Limits of Mersenne-Based OWFs;;;Hong-Sen Yang, Qun-Xiong Zheng, Lin Jiao;;;2026/3146;;;none;;;2026-12-01;;;proofs/zk-protocols
+Counterexamples to Hardness Amplification of Inefficiently Verifiable Puzzles and NIZK Soundness;;;Manu Kondapaneni, George Lu, LaKyah Tyner, Daniel Wichs;;;2026/3142;;;none;;;2026-12-01;;;proofs/zk-protocols/hash,security
+HatTrick: Efficient Dishonest-Majority MPC with Half-Authenticated Triples;;;Sebastian Hasler;;;2026/3136;;;none;;;2026-12-01;;;proofs/iop
 Dynamic Distributed Key Generation for Schnorr-based Threshold Signatures;;;Will Wang, Syh-Yuan Tan, Ryan Chow, Chanson Chan, Martin Zhao;;;2026/3125;;;none;;;2026-11-30;;;security
 Witness Encryption from Merkle Puzzles;;;Ziyi Guan, Eylon Yogev;;;2026/3124;;;none;;;2026-11-30;;;security
 The planted vector of the improved low-density lattice is almost never shortest above density $1/c_0'$: the converse of the Coster–Joux–LaMacchia–Odlyzko–Schnorr–Stern theorem;;;Attia Ahmed;;;2026/3117;;;https://github.com/Attia-Ahmed/cjloss;;;2026-11-29;;;formal
@@ -479,7 +484,7 @@ NAIBI: Binding Reconciliation KEMs and Ephemeral Key Agreement over Non-Split Co
 Beyond Blockchain Ballots: UC-Secure Layer-2 Voting and Governance;;;Raghav Bhaskar, Pooya Farshim, Matthias Fitzi, Aggelos Kiayias;;;2026/1521;;;none;;;2026-07-24;;;security
 STEBR: A Timed-Erasure, Threshold-Gated Backup Ratchet;;;Shaurya Pratap Singh;;;2026/1513;;;none;;;2026-07-24;;;security
 Quantum Lazy Sampling and Path Recording for Any Group;;;Ben Foxman, Alex Lombardi, Fermi Ma, Barak Nehoran, John Wright;;;2026/1510;;;none;;;2026-07-23;;;security
-ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets;;;Vincenzo Botta, Michal Pospieszalski, Emanuele Ragnoli, Justus Ranvier;;;2026/1508;;;none;;;2026-07-23;;;post-quantum,proofs/applications,proofs/zk-protocols/group,security
+ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets;;;Vincenzo Botta, Michal Pospieszalski, Emanuele Ragnoli, Justus Ranvier;;;2026/1508;;;none;;;2026-07-23;;;post-quantum,proofs/snark/group,proofs/zkvm,security
 SM4th and uBlockith: VOLE-based Post-Quantum Signature Schemes from Chinese Block Ciphers;;;Weihan Li, Yuchen Wang, Zhelei Zhou, Cheng Hong, Tao Wei;;;2026/1506;;;none;;;2026-07-23;;;post-quantum,proofs/zk-protocols
 How to Define Expected Quantum Polynomial-Time Zero Knowledge Simulation;;;Zhengnan Lai, Nicholas Spooner, Max Tromanhauser;;;2026/1500;;;none;;;2026-07-22;;;post-quantum,proofs
 Bob DyLean: A Framework for the Symbolic Analysis of Cryptographic Protocols in Lean;;;Théophile Wallez, Cas Cremers;;;2026/1493;;;none;;;2026-07-21;;;formal,post-quantum,security

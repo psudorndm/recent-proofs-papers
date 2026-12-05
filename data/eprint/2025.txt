@@ -106,6 +106,7 @@ VerfCNN, Optimal Complexity zkSNARK for Convolutional Neural Networks;;;Wenjie Q
 Proving Authenticated Key Exchange via Memory-Efficient Reductions;;;Jiaxin Pan, Runzhi Zeng;;;2025/2015;;;none;;;2025-10-29;;;post-quantum,security
 Multi-Splitting Forking Based Modular Security of Signatures in Multivariate Quadratic Setting;;;Sanjit Chatterjee, Tapas Pandit, Subhabrata Samajder;;;2025/2014;;;none;;;2025-10-29;;;post-quantum,security
 On the Distribution of the Distances of Random Words;;;Benjamin E. Diamond, Angus Gruen;;;2025/2010;;;none;;;2025-10-28;;;proofs/snark
+k-Anonymous Group Signatures;;;Shalini Banerjee, Andrey Bozhko, Andy Rupp;;;2025/2007;;;none;;;2025-10-27;;;proofs/snark/group
 Reactive Correctness, sINDCPA-D-Security and Deterministic Evaluation for TFHE;;;Nigel Smart, Michael Walter;;;2025/2005;;;none;;;2025-10-27;;;security
 Trust, But Verify When Using the Powers of Tau;;;Karim Baghery;;;2025/2000;;;none;;;2025-10-26;;;proofs/snark/group
 New Security Proofs of MPC-in-the-Head Signatures in the Quantum Random Oracle Model;;;Haruhisa Kosuge, Keita Xagawa;;;2025/1999;;;none;;;2025-10-26;;;post-quantum,proofs/zk-protocols,security
