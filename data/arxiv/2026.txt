@@ -1,6 +1,14 @@
+End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference;;;Jianqiao Mo, Alhad Daftardar, Gaurav Kuwar, Benedikt Bünz, Brandon Reagen;;;2612.11503;;;none;;;2026-12-07;;;proofs/applications,proofs/iop
+One Round or Two? Stateful Threshold Hash-Based Signatures from Symmetric Primitives;;;Anis Bkakria;;;2612.11465;;;none;;;2026-12-07;;;post-quantum,security
+Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance;;;Vishnu Narayanan Anilkumar, Abhijith Babu, Nandana Thilak;;;2612.11211;;;none;;;2026-12-07;;;formal,post-quantum
+Performance and Security Analysis of Noise-Aware Sequential Quantum Secret Sharing Using Single-Qudit Systems;;;Kartick Sutradhar;;;2612.10861;;;none;;;2026-12-07;;;security
+Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents;;;Tomisin Fagbola, Olaoluwa Akerele;;;2612.09322;;;none;;;2026-12-06;;;formal
+Quantum Pseudorandomness of Concatenation-Keyed Permutation-based Functions;;;Min Liang, Fengmei Liu;;;2612.09036;;;none;;;2026-12-05;;;post-quantum,security
+Differential-phase-shift QKD with correlated sources characterized by vacuum-state emission probabilities;;;Akihiro Mizutani, Guillermo Currás-Lorenzo, Álvaro Navarrete, Margarida Pereira;;;2612.07228;;;none;;;2026-12-04;;;security
 Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem;;;Alper Cakan, Dakshita Khurana, Kabir Tomer;;;2612.06198;;;none;;;2026-12-03;;;post-quantum,security
 Who Checks the Model Checkers: Hardened Testing of TLA+ Tools;;;Igor Konnov;;;2612.06013;;;none;;;2026-12-03;;;formal
 Enacting Authenticated-OCI in WPA2, can you KRACK?;;;Anand Agrawal, Ashlin Chirakkal, Urbi Chatterjee, Sudipta Chattopadhyay, Jianying Zhou, Rajib Ranjan Maiti;;;2612.05034;;;none;;;2026-12-03;;;formal
+Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference;;;Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng;;;2612.06368;;;none;;;2026-12-02;;;post-quantum,proofs
 Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls;;;Ridwan Amure, Precious Sanni;;;2612.03586;;;https://github.com/instabaines/semantic-firewall-mcp;;;2026-12-02;;;formal
 Verifiable Differential Privacy for Secure Aggregation in Malicious Settings;;;Fuyi Wang, Jiahuai Mao, Yuxin Cao, Wei Song, Chao Chen, Kok-Leong Ong;;;2612.01647;;;none;;;2026-12-01;;;proofs/iop,security
 Proof of Consent;;;David Schmid, Mihael Liskij, François Hublet, David Basin;;;2612.01463;;;none;;;2026-12-01;;;formal
@@ -14,7 +22,7 @@ Fast-Encodable Locally Testable Codes for Collective Data Availability Sampling;
 Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography;;;William Gay, Fernando Granha Jeronimo;;;2611.37771;;;none;;;2026-11-27;;;proofs/iop
 Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools;;;Md Nazrul Huda Shanto, Paritosh Ramanan;;;2611.36609;;;https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs;;;2026-11-26;;;proofs
 Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs;;;Sabrina Tabassum, Hassan Jameel Asghar;;;2611.35549;;;none;;;2026-11-26;;;proofs/pcs
-Tailor: Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems;;;Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Brandon Reagen;;;2611.35448;;;none;;;2026-11-26;;;proofs
+Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems;;;Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Brandon Reagen;;;2611.35448;;;none;;;2026-11-26;;;proofs
 Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;none;;;2026-11-25;;;post-quantum,proofs/applications,proofs/snark/hash,proofs/snark/lattice
 FlashProve-Next: Verifiable Inference for Production LLM APIs;;;Liang Song;;;2611.33741;;;https://github.com/s-JoL/FlashProve-Next;;;2026-11-25;;;formal,proofs/applications
 Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;none;;;2026-11-25;;;post-quantum,security

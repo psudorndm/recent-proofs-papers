@@ -1,3 +1,7 @@
+LACUNA: Constraint-Guided Fuzzing for zkVM Soundness Bugs;;;Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao;;;2026/3184;;;none;;;2026-12-03;;;proofs/zkvm
+ZKSCOPE: Detecting Private Input Leakage in Zero-Knowledge Circuits;;;Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao;;;2026/3183;;;none;;;2026-12-03;;;proofs
+The Price of Long Linear Tweakeys in (Tweakable) Even-Mansour Ciphers;;;Jordan Naccache;;;2026/3173;;;none;;;2026-12-02;;;security
+Worst-to-average Case Hardness of Sparse--LPN via Biased Fourier Analysis;;;Maxime Bombar, Thomas Debris-Alazard, Pierre Loisel;;;2026/3169;;;none;;;2026-12-02;;;security
 Loki: Updatable Anonymous Credentials from Dynamic zkSNARKs;;;Zhongjing Wei, Charalampos Papamanthou, Alin Tomescu, Yupeng Zhang;;;2026/3160;;;none;;;2026-12-01;;;proofs/applications,proofs/snark/group
 Exact multiplicative complexity of multi-operand addition and bit heaps;;;Ido Rosenbaum;;;2026/3158;;;none;;;2026-12-01;;;formal,proofs
 Are Two Nonlinear Components Enough: Frobenius-Exponent Parameterization and the Algebraic Limits of Mersenne-Based OWFs;;;Hong-Sen Yang, Qun-Xiong Zheng, Lin Jiao;;;2026/3146;;;none;;;2026-12-01;;;proofs/zk-protocols
@@ -116,7 +120,7 @@ Weir: Bounded-Memory Indexing and Proving with Sequential Storage;;;Kyeongtae Le
 Penalty Deposits For Discrete Logarithms;;;Francisco Vial-Prado, Louis Goubin;;;2026/2687;;;none;;;2026-10-29;;;proofs
 Stop Calling Them Provers: The Case for Calling ProVerif and Tamarin Symbolic Protocol Analyzers;;;Nadim Kobeissi;;;2026/2683;;;none;;;2026-10-29;;;formal,security
 Improving Code Rate and Query Complexity for the Ligero-IOP System;;;Ignacio Cascudo, Carmit Hazay, Muthu Venkitasubramaniam;;;2026/2681;;;none;;;2026-10-29;;;proofs/iop/hash
-Cryptanalysis and Enhancement of VTBSAE: Provably Secure Verifier-Based PAKE Protocols for the Industrial Internet of Things;;;Jiahui Gao, Zhiqiang Zhao, Xuexian Hu;;;2026/2679;;;none;;;2026-10-29;;;security
+Cryptanalysis and Enhancement of VTBSAE: Provably Secure Verifier-Based PAKE Protocols for the Industrial Internet of Things;;;Jiahui Gao, Zhiqiang Zhao, Xuexian Hu;;;2026/2679;;;none;;;2026-10-29;;;formal,security
 High Precision Noise Cleaning for CKKS with Application to Asynchronous Threshold CKKS;;;Zhihao Li, Cheng Hong, Tao Wei;;;2026/2675;;;none;;;2026-10-29;;;security
 Nenya: Efficient zkSNARKs for Integer Rings Z/2kZ via Reverse Multiplication-Friendly Embeddings;;;Tianyu Zhang, Nikita Borisov, Yupeng Zhang;;;2026/2672;;;none;;;2026-10-28;;;proofs/pcs/code,proofs/snark/code
 Beyond the Event Horizon of Keccak, Extending the Observation from 2011 and applications;;;Danilo Gligoroski;;;2026/2671;;;none;;;2026-10-28;;;formal,proofs
@@ -418,7 +422,7 @@ De-SyRIS: A Decentralized Sybil-Resistant Identity System Using Mutual Facial Bi
 Elementary-Vector Modeling for Shorter VOLE-Based Signatures from SD and PKP;;;Boyuan Gao, Zongyang Zhang, Weihan Li, Jianwei Liu, Jianting Ning;;;2026/1722;;;none;;;2026-08-18;;;post-quantum,proofs
 Verifiable Compression of Images;;;Yue Zhang, Mingxun Zhou, Benedikt Bünz;;;2026/1717;;;none;;;2026-08-17;;;proofs/pcs,proofs/snark
 Silent Threshold Encryption from Lattices;;;Jeffrey Champion, David J. Wu, Shota Yamada;;;2026/1716;;;none;;;2026-08-17;;;post-quantum,security
-Auditable Continuous Group Key Agreement;;;Easwar Vivek Mangipudi, Maddie Gorman, Sasha Levinshteyn;;;2026/1710;;;none;;;2026-08-17;;;post-quantum,proofs/snark/hash,security
+Auditable Continuous Group Key Agreement;;;Easwar Vivek Mangipudi, Maddie Gorman, Sasha Levinshteyn, Alessandro Baccarini;;;2026/1710;;;none;;;2026-08-17;;;post-quantum,security
 Ring Signatures with Personalized Anonymity;;;Kyosuke Yamashita, Keisuke Hara;;;2026/1709;;;none;;;2026-08-17;;;proofs/zk-protocols,security
 A decrementally-improved algorithm for Boolean MQ;;;Charles Bouillaguet, Julia Sauvage;;;2026/1704;;;none;;;2026-08-16;;;post-quantum,proofs/zk-protocols
 MamaBearZKP: A Holistic Co-design of Prime Fields and Proving Stacks for High-Throughput ZKP on Modern CPUs;;;Jipeng Zhang, Yanpei Guo, Tao Lu, Hao Cheng, Jiaheng Zhang;;;2026/1698;;;none;;;2026-08-15;;;proofs/iop/hash,proofs/snark/hash
@@ -850,7 +854,7 @@ Bittersweet Signatures: Bringing LWR to a Picnic for Hardware-Friendly MPC-in-th
 Anonymity of X-Wing and its Variants;;;Jiawei Bao, Jiaxin Pan;;;2026/396;;;none;;;2026-02-26;;;post-quantum,security
 Zero-Knowledge IOPPs for Constrained Interleaved Codes;;;Alessandro Chiesa, Giacomo Fenzi, Guy Weissenberg;;;2026/391;;;none;;;2026-02-25;;;proofs/iop/code,proofs/snark/code
 Succinct Arguments for BatchQMA and Friends under 6 Rounds;;;Rishab Goyal, Aditya Jain, Shashwatha Mitra GB;;;2026/390;;;none;;;2026-02-25;;;post-quantum,proofs/snark/lattice,security
-Frontdoors, Not Backdoors: Accountable Anonymity for National Digital Identity;;;Shailesh Mishra, Roxanne Chevalley, Martin Burkhart, Bryan Ford;;;2026/389;;;none;;;2026-02-25;;;proofs/applications
+Frontdoors, Not Backdoors: Accountable Anonymity for National Digital Identity;;;Shailesh Mishra, Roxanne Chevalley, Antoine Bastide, Martin Burkhart, Bryan Ford;;;2026/389;;;none;;;2026-02-25;;;proofs/applications
 Enabling Privacy-Preserving Data Valuation: A Verifiable Framework via Zero-Knowledge Proofs;;;Ruibang Liu, Minyu Chen, Dengji Ma, Guoqiang Li;;;2026/385;;;none;;;2026-02-25;;;proofs/iop
 Multi-Key Security in the Quantum World: Revisiting Tweakable Even-Mansour and FX;;;Rentaro Shiba, Tetsu Iwata;;;2026/382;;;none;;;2026-02-24;;;post-quantum,security
 Lattice HD Wallets: Post-Quantum BIP32 Hierarchical Deterministic Wallets from Lattice Assumptions;;;Conor Deegan, James Fitzwater, Kamil Doruk Gur, David Nugent;;;2026/380;;;none;;;2026-02-24;;;post-quantum,security
@@ -878,7 +882,7 @@ Proving Knowledge of Syndrome Decoding Problems with Soundness;;;Felice Manganie
 Security of the Fischlin Transform in Quantum Random Oracle Model;;;Christian Majenz, Jaya Sharma;;;2026/311;;;none;;;2026-02-18;;;post-quantum,proofs/zk-protocols,security
 Bolt: Faster SNARKs from Sketched Codes;;;Kobi Gurkan, Andrija Novakovic, Ron D. Rothblum;;;2026/310;;;none;;;2026-02-18;;;proofs/pcs/code,proofs/pcs/hash,proofs/snark/code,proofs/snark/hash
 Anamorphic E-Voting: Coercion-Resistant Through Fake and Real Votes;;;Antonis Michalas;;;2026/308;;;none;;;2026-02-18;;;security
-Composition Theorems for Zero-Knowledge IOPs;;;Himanshu Vashishth, Mor Weiss;;;2026/307;;;none;;;2026-02-18;;;proofs/iop,proofs/snark
+Composition Theorems for Zero-Knowledge IOPs;;;Himanshu Vashishth, Mor Weiss;;;2026/307;;;none;;;2026-02-18;;;proofs/iop/hash,proofs/snark/hash
 Non Interactive MPC, (Quantumly) Revisited;;;Prabhanjan Ananth, Divyanshu Bhardwaj, Aparna Gupte;;;2026/302;;;none;;;2026-02-18;;;post-quantum,security
 Weak Zero-Knowledge and One-Way Functions;;;Rohit Chatterjee, Yunqi Li, Prashant Nalini Vasudevan;;;2026/299;;;none;;;2026-02-18;;;proofs/zk-protocols
 Post-Quantum Adaptor Signatures with Strong Security from Cryptographic Group Actions;;;Ryann Cartor, Nathan Daly, Giulia Gaggero, Jason T. LeGrow, Andrea Sanguineti, Silvia Sconza;;;2026/294;;;none;;;2026-02-17;;;post-quantum,proofs/zk-protocols
