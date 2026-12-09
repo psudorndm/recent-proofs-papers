@@ -1,3 +1,24 @@
+On the (In)Security of Zero-Knowledge Quantized Inference;;;Jiayi Xu, Chongyang Gao, Xinpeng Yang, Anish Subash, Tong Zhou, Meng Hao, Xiaolin Xu, Chenkai Weng;;;2026/3228;;;none;;;2026-12-06;;;proofs/applications
+Hotwire: Linking zkVM Tables without Fingerprints;;;Quang Dao, Justin Thaler, Emile Wambsgans;;;2026/3226;;;none;;;2026-12-06;;;post-quantum,proofs/zkvm
+Limits on the Efficiency of Hash-Based Signatures;;;Naman Kumar;;;2026/3224;;;none;;;2026-12-05;;;post-quantum,security
+Foundations of Anamorphic Functional Encryption: Framework and Constructions;;;Nabanita Chakraborty, Ratna Dutta;;;2026/3221;;;none;;;2026-12-05;;;security
+OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256;;;Danilo Gligoroski;;;2026/3220;;;none;;;2026-12-05;;;proofs/zk-protocols,security
+Don’t Prove ML-DSA, Rerandomize It: Device Binding for Post-Quantum Anonymous Credentials;;;Silvio Dragone, Sebastian Faller, Anja Lehmann, Vadim Lyubashevsky, Antonio Merino-Gallardo, Raphael Polig;;;2026/3219;;;none;;;2026-12-05;;;post-quantum,proofs/applications
+Batched-IBE: Standard Model, Standard Static Assumptions and More;;;Yihan Bao, Chang Xu, Liehuang Zhu, Fuchun Guo, Chuan Zhang, Hongyi Liu;;;2026/3217;;;none;;;2026-12-05;;;security
+SRD-HIBE: Hierarchical Identity-Based Encryption from Single NTRU Relations;;;Renjie Jin, Hengyi Luo, Jinrong Chen, Rongmao Chen, Yi Wang, Longjiang Qu;;;2026/3215;;;none;;;2026-12-05;;;post-quantum,security
+CALLA: Confidential Assets from Lattice Lookup Arguments;;;Dmytro Zakharov, Mykyta Redko, Viktoriia Balatska, Yevhen Hrubiian;;;2026/3211;;;none;;;2026-12-04;;;formal,post-quantum,proofs/iop/group,proofs/iop/lattice,proofs/snark/group,proofs/snark/lattice,security
+Updatable Signatures from Ordinary Signatures;;;Haotian Yin, Jie Zhang;;;2026/3209;;;none;;;2026-12-04;;;post-quantum,security
+Three Repetitions Suffice: Concrete RAA Bounds for Private MSM Outsourcing;;;Majid Khabbazian;;;2026/3205;;;none;;;2026-12-04;;;proofs
+Exploiting Multiple Residue Relations in CICO Attacks on Polocolo;;;Hanbeom Shin, Sunyeop Kim;;;2026/3204;;;none;;;2026-12-04;;;proofs
+NACRE: Non-transferable Anonymous Credentials with optional anonymity Revocation from supersingular Elliptic-curve isogenies;;;Paulo L. Barreto, Lucas C. Cardoso, Dustin Ray, Marcos A. Simplicio Jr.;;;2026/3203;;;none;;;2026-12-04;;;post-quantum,proofs/applications,proofs/iop/group,proofs/iop/hash,security
+Threshold Tallying from Masked Shamir Shares;;;Pau Escrich, Arnau Cube, Marta Bellés-Muñoz, Roger Baig;;;2026/3202;;;none;;;2026-12-03;;;formal
+Hint-Free Aggregate Signatures via Proof Composition in the Plain Model;;;Rahul Dintyala, Shafik Nassar, Brent Waters;;;2026/3197;;;none;;;2026-12-03;;;post-quantum,proofs/snark/lattice,security
+Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem;;;Alper Cakan, Dakshita Khurana, Kabir Tomer;;;2026/3196;;;none;;;2026-12-03;;;post-quantum,security
+Enriching Standardized Lattice Signatures, Generically;;;Chad Sharp, Anna P. Y. Woo, Chris Peikert, Paul Grubbs;;;2026/3195;;;none;;;2026-12-03;;;formal,post-quantum,proofs/applications,proofs/snark/lattice,security
+Note on reprogramming techniques with application to hash-based signatures;;;Mikhail Kudinov;;;2026/3191;;;none;;;2026-12-03;;;post-quantum,security
+ListFold: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement;;;Ignacio Cascudo, Daniele Cozzo, Dario Fiore, Antonio Guimarães, Aoxuan Li;;;2026/3188;;;none;;;2026-12-03;;;proofs/pcs/code,proofs/pcs/hash
+Every Draw Counts: Implementing and Formally Verifying Modular, Adaptively Secure Stake-Based Threshold Multisignatures;;;Wuyunsiqin, Pyrros Chaidos, Pooya Farshim, Denis Firsov, Jia Liu, Raphael Toledo, Bingsheng Zhang;;;2026/3186;;;none;;;2026-12-03;;;formal,proofs/snark/group,proofs/snark/hash,security
+Security of a Repaired SDitH v3 Family in the Quantum Random-Oracle and Ideal-Cipher Models;;;Xiangzheng Zhao, Yihang Cheng, Zhiyu Zhang, Siwei Sun;;;2026/3185;;;none;;;2026-12-03;;;post-quantum,security
 LACUNA: Constraint-Guided Fuzzing for zkVM Soundness Bugs;;;Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao;;;2026/3184;;;none;;;2026-12-03;;;proofs/zkvm
 ZKSCOPE: Detecting Private Input Leakage in Zero-Knowledge Circuits;;;Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao;;;2026/3183;;;none;;;2026-12-03;;;proofs
 The Price of Long Linear Tweakeys in (Tweakable) Even-Mansour Ciphers;;;Jordan Naccache;;;2026/3173;;;none;;;2026-12-02;;;security

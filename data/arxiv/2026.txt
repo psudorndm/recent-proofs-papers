@@ -1,3 +1,6 @@
+UPPIT: Unlinkable Single Sign-On with Pairwise Pseudonyms and Threshold Support;;;Kevin Röbert, Janik Noel Schug, August See, Hannes Federrath, Mathias Fischer;;;2612.13248;;;none;;;2026-12-08;;;formal
+Succinct Certificates for Boolean Unsatisfiability: Tiny LRAT Proofs using STARKs;;;Guy Katz;;;2612.12743;;;none;;;2026-12-08;;;proofs/snark/hash
+Causal distance: comparing randomized computations that must be matched in time;;;Sebastian Ben Daniel;;;2612.12703;;;none;;;2026-12-08;;;proofs
 End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference;;;Jianqiao Mo, Alhad Daftardar, Gaurav Kuwar, Benedikt Bünz, Brandon Reagen;;;2612.11503;;;none;;;2026-12-07;;;proofs/applications,proofs/iop
 One Round or Two? Stateful Threshold Hash-Based Signatures from Symmetric Primitives;;;Anis Bkakria;;;2612.11465;;;none;;;2026-12-07;;;post-quantum,security
 Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance;;;Vishnu Narayanan Anilkumar, Abhijith Babu, Nandana Thilak;;;2612.11211;;;none;;;2026-12-07;;;formal,post-quantum
