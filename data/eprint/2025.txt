@@ -742,6 +742,6 @@ Registered ABE and Adaptively-Secure Broadcast Encryption from Succinct LWE;;;Je
 Keyed-Verification Anonymous Credentials with Highly Efficient Partial Disclosure;;;Omid Mirzamohammadi, Jan Bobolz, Mahdi Sedaghat, Emad Heydari Beni, Aysajan Abidin, Dave Singelee, Bart Preneel;;;2025/041;;;none;;;2025-01-10;;;proofs/applications
 VDORAM: Towards a Random Access Machine with Both Public Verifiability and Distributed Obliviousness;;;Huayi Qi, Minghui Xu, Xiaohua Jia, Xiuzhen Cheng;;;2025/039;;;none;;;2025-01-10;;;proofs/applications,proofs/snark,security
 Extending Groth16 for Disjunctive Statements;;;Xudong Zhu, Xinxuan Zhang, Xuyang Song, Yi Deng, Yuanju Wei, Liuyu Yang;;;2025/028;;;none;;;2025-01-08;;;proofs/applications,proofs/snark/group,proofs/zk-protocols/group
-Chosen-Ciphertext Security for Functional Encryption with Multiple Users: Definitions and Generic Concrete Constructions;;;Ky Nguyen;;;2025/025;;;none;;;2025-01-07;;;security
+Chosen-Ciphertext Security for Functional Encryption with Multiple Users;;;Ky Nguyen;;;2025/025;;;none;;;2025-01-07;;;proofs/zk-protocols
 A Survey of Interactive Verifiable Computing: Utilizing Randomness in Low-Degree Polynomials;;;Angold Wang;;;2025/008;;;none;;;2025-01-02;;;proofs/iop,proofs/snark
 Voting with coercion resistance and everlasting privacy using linkable ring signatures;;;Panagiotis Grontas, Aris Pagourtzis, Marianna Spyrakou;;;2025/002;;;none;;;2025-01-01;;;proofs/applications

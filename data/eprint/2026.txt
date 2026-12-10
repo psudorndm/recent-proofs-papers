@@ -450,7 +450,7 @@ MamaBearZKP: A Holistic Co-design of Prime Fields and Proving Stacks for High-Th
 Toward Secure Compilation: Leakage Detection for Masked Implementations in Jasmin;;;Nicolai Schmitt, Sven Wroblewski, Fabio Campos, Andreas Heinemann;;;2026/1696;;;none;;;2026-08-15;;;formal
 On the Impossibility of Robust Combiners for Cryptographic Groups;;;Cong Zhang, Wenli Wang, Taiyu Wang, Hong-Sheng Zhou, Pengfei Chen, Zhihong Jia, Jian Liu, Jinfei Liu, Moti Yung, Kui Ren;;;2026/1695;;;none;;;2026-08-15;;;security
 How to Attack Poseidon via Smart Subspace Restriction;;;Amit Singh Bhati, Sundas Tariq, Tomer Ashur;;;2026/1692;;;none;;;2026-08-15;;;proofs/snark
-Concurrently Secure Compact Blind Signatures from Module-SIS;;;Olivier Blazy, Lola-Baie Mallordy, Weiqiang Wen;;;2026/1690;;;none;;;2026-08-14;;;post-quantum,proofs/zk-protocols/lattice
+Concurrently Secure Compact Blind Signatures from Standard Lattice Assumptions;;;Olivier Blazy, Lola-Baie Mallordy, Weiqiang Wen;;;2026/1690;;;none;;;2026-08-14;;;post-quantum,proofs/zk-protocols/lattice
 Theoretical Open Problems in Symmetric Cryptography: Verifiable LLM-Guided Analysis;;;Yufei Yuan, Yaoda Hu, Yixin Zhang, Lei Zhang, Wenling Wu;;;2026/1687;;;none;;;2026-08-14;;;formal
 Incomplete Ciphertext Comparison in ML-KEM: From an IND-CCA2 Break to Key Recovery;;;Bhabani Sankar Das;;;2026/1682;;;none;;;2026-08-13;;;post-quantum,security
 Critical-Round Special Soundness for Multi-Round Proofs;;;Masayuki Abe, David Balbás, Dung Bui, Miyako Ohkubo, Zehua Shang, Akira Takahashi, Mehdi Tibouchi;;;2026/1679;;;none;;;2026-08-13;;;proofs/iop/group,proofs/iop/hash,proofs/pcs/group,proofs/pcs/hash,proofs/snark/group,proofs/snark/hash,proofs/zk-protocols/group,proofs/zk-protocols/hash
