@@ -1,3 +1,6 @@
+Security evaluation framework for integrated photonic components in quantum key distribution;;;Chenyu Xu, Zhenbin Zhang, Ziji Wang, Xinze Li, Zijian Li, Yongqiang Du, Kejin Wei;;;2612.17145;;;none;;;2026-12-10;;;security
+Verifiable Criteria Evaluation in Certificate Issuance: Design and Implementation with a zkVM;;;Ryosuke Abe, Rintaro Inagaki, Shigeya Suzuki;;;2612.16254;;;none;;;2026-12-10;;;proofs/zkvm
+Normalization By Evaluation of Higher-Order Rows;;;Alex Hubers, J. Garrett Morris;;;2612.15867;;;none;;;2026-12-09;;;proofs
 UPPIT: Unlinkable Single Sign-On with Pairwise Pseudonyms and Threshold Support;;;Kevin Röbert, Janik Noel Schug, August See, Hannes Federrath, Mathias Fischer;;;2612.13248;;;none;;;2026-12-08;;;formal
 Succinct Certificates for Boolean Unsatisfiability: Tiny LRAT Proofs using STARKs;;;Guy Katz;;;2612.12743;;;none;;;2026-12-08;;;proofs/snark/hash
 Causal distance: comparing randomized computations that must be matched in time;;;Sebastian Ben Daniel;;;2612.12703;;;none;;;2026-12-08;;;proofs

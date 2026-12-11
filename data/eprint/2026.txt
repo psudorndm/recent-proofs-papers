@@ -1,3 +1,16 @@
+OpenAC+: Generalized Predicates, Issuer Hiding and Revocation for Transparent Anonymous Credentials;;;Vivian Plasencia, Vikas Rushi, Moven Tsai, Hy Ngo;;;2026/3256;;;none;;;2026-12-08;;;proofs/applications
+Pairing-Based Locally Verifiable Aggregate Signatures without Random Oracles;;;Hao Huang, Zhedong Wang, Dawu Gu;;;2026/3255;;;none;;;2026-12-08;;;proofs/snark/group,security
+Groth’s Lower Bound Is Tight: Two-Group-Element zk-SNARKs for NP Without Random Oracles;;;Alireza Shirzad;;;2026/3250;;;none;;;2026-12-07;;;proofs/snark/group,security
+Approximate Common Divisors and Learning with Errors: The Cost and Benefit of Integrality;;;Nick Howgrave-Graham;;;2026/3249;;;none;;;2026-12-07;;;post-quantum,security
+Amortizing SDitH Proofs: Direct Sums and Joint Signatures;;;Alessandro Budroni, Maja Lie, Benjamin Marsh;;;2026/3247;;;none;;;2026-12-07;;;post-quantum,proofs/applications,proofs/zk-protocols/code,security
+Verified but Vacuous: Lessons from Formalizing the XOR-then-MAC Combiner with an LLM;;;Ada Mainetti, Christian Schaffner, Sebastian R. Verschoor;;;2026/3244;;;none;;;2026-12-07;;;formal,post-quantum
+If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;none;;;2026-12-07;;;post-quantum,proofs,security
+E$\ell\ell$Poly: On $\ell-$Polynomials for Isogeny-based Cryptography and zk-SNARKs;;;Mohamadou Sall, M. Anwar Hasan;;;2026/3241;;;none;;;2026-12-07;;;post-quantum,proofs/snark/group
+Preservation of Speculative Constant-Time across Library Boundaries;;;H.M. Yousuf, Rifat Ahmed;;;2026/3240;;;none;;;2026-12-07;;;formal
+Ring-Bound Linkable Ring Signatures with Constant Online Cost;;;Yuanshao Liang;;;2026/3236;;;none;;;2026-12-07;;;proofs/pcs/group,security
+Compressing SNOVA Public Keys;;;Mustafa Solmaz, Talha Arıkan;;;2026/3234;;;none;;;2026-12-06;;;post-quantum,security
+LDLWE: An LWE-Based PKE/KEM Using Low-Density Lattice Codes;;;Reza hooshmand, Sajjad Alizadeh, Mohammad Sadegh Ahmadi;;;2026/3232;;;none;;;2026-12-06;;;post-quantum,security
+Blockchain Security before Full Post-Quantum Migration under Weakened ECDLP Assumptions;;;Süleyman Kardas, Mehmet Sabir Kiraz;;;2026/3230;;;none;;;2026-12-06;;;post-quantum,proofs/applications,proofs/pcs/group,proofs/pcs/hash,proofs/snark/group,proofs/snark/hash
 On the (In)Security of Zero-Knowledge Quantized Inference;;;Jiayi Xu, Chongyang Gao, Xinpeng Yang, Anish Subash, Tong Zhou, Meng Hao, Xiaolin Xu, Chenkai Weng;;;2026/3228;;;none;;;2026-12-06;;;proofs/applications
 Hotwire: Linking zkVM Tables without Fingerprints;;;Quang Dao, Justin Thaler, Emile Wambsgans;;;2026/3226;;;none;;;2026-12-06;;;post-quantum,proofs/zkvm
 Limits on the Efficiency of Hash-Based Signatures;;;Naman Kumar;;;2026/3224;;;none;;;2026-12-05;;;post-quantum,security
