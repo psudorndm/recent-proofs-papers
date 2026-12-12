@@ -373,7 +373,7 @@ OhLaLa: Combined Security against Region Fault Attacks in Constant Protection Or
 Threshold Structure-Preserving Signatures with Randomizable Key;;;Ahmet Ramazan Ağırtaş, Emircan Çelik, Oğuz Yayla;;;2025/1273;;;none;;;2025-07-10;;;security
 Applications Of Zero-Knowledge Proofs On Bitcoin;;;Yusuf Ozmiş;;;2025/1271;;;none;;;2025-07-10;;;proofs/applications,proofs/snark/hash
 Linear Prover IOPs in Log Star Rounds;;;Noor Athamnah, Noga Ron-Zewi, Ron D. Rothblum;;;2025/1269;;;none;;;2025-07-10;;;proofs/iop,proofs/zk-protocols
-What’s the Matter? An In-Depth Security Analysis of the Matter Protocol;;;Sayon Duttagupta, Arman Kolozyan, Georgio Nicolas, Dave Singelee, Bart Preneel;;;2025/1268;;;none;;;2025-07-10;;;formal,proofs/zk-protocols/group
+What’s the Matter? An In-Depth Security Analysis of the Matter Protocol;;;Sayon Duttagupta, Arman Kolozyan, Georgio Nicolas, Dave Singelée, Bart Preneel;;;2025/1268;;;none;;;2025-07-10;;;formal,proofs/zk-protocols/group
 Efficiently parsing existing eID documents for zero-knowledge proofs;;;Tom Godden, Ruben De Smet, Kris Steenhaut, An Braeken;;;2025/1266;;;none;;;2025-07-09;;;proofs/snark
 Copy Protecting Cryptographic Functionalities over Entropic Inputs;;;Fuyuki Kitagawa, Takashi Yamakawa;;;2025/1264;;;none;;;2025-07-09;;;post-quantum,security
 Preimage-type Attacks for Reduced Ascon-Hash: Application to Ed25519;;;Marcel Nageler, Lorenz Schmid, Maria Eichlseder;;;2025/1259;;;none;;;2025-07-08;;;proofs/zk-protocols

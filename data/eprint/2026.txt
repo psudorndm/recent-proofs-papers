@@ -1,3 +1,9 @@
+Algebraic Cryptanalysis of ZK-Friendly Hash Function Polocolo;;;Bo Xu, Xingwei Ren, Yongqiang Li, Ya Han, Mingsheng Wang;;;2026/3278;;;none;;;2026-12-09;;;proofs/snark
+EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging;;;Katina Thongvong, Nektarios Georgios Tsoutsos;;;2026/3269;;;none;;;2026-12-09;;;formal,post-quantum
+Quantum Cryptography without Entanglement;;;Minki Hhan, Tomoyuki Morimae, Keita Xagawa;;;2026/3268;;;none;;;2026-12-09;;;security
+Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver;;;Valerii Matkivskyi;;;2026/3265;;;none;;;2026-12-08;;;formal,post-quantum
+FastBool: Efficient Booleanity Checking via Structured Modular Projections;;;Quang Dao;;;2026/3264;;;none;;;2026-12-08;;;formal,proofs/iop,proofs/snark
+Witness Semantic Security and the Size of Exceptional Challenge Sets;;;Aleck Nash;;;2026/3261;;;none;;;2026-12-08;;;formal
 OpenAC+: Generalized Predicates, Issuer Hiding and Revocation for Transparent Anonymous Credentials;;;Vivian Plasencia, Vikas Rushi, Moven Tsai, Hy Ngo;;;2026/3256;;;none;;;2026-12-08;;;proofs/applications
 Pairing-Based Locally Verifiable Aggregate Signatures without Random Oracles;;;Hao Huang, Zhedong Wang, Dawu Gu;;;2026/3255;;;none;;;2026-12-08;;;proofs/snark/group,security
 Groth’s Lower Bound Is Tight: Two-Group-Element zk-SNARKs for NP Without Random Oracles;;;Alireza Shirzad;;;2026/3250;;;none;;;2026-12-07;;;proofs/snark/group,security
@@ -7,7 +13,7 @@ Verified but Vacuous: Lessons from Formalizing the XOR-then-MAC Combiner with an
 If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;none;;;2026-12-07;;;post-quantum,proofs,security
 E$\ell\ell$Poly: On $\ell-$Polynomials for Isogeny-based Cryptography and zk-SNARKs;;;Mohamadou Sall, M. Anwar Hasan;;;2026/3241;;;none;;;2026-12-07;;;post-quantum,proofs/snark/group
 Preservation of Speculative Constant-Time across Library Boundaries;;;H.M. Yousuf, Rifat Ahmed;;;2026/3240;;;none;;;2026-12-07;;;formal
-Ring-Bound Linkable Ring Signatures with Constant Online Cost;;;Yuanshao Liang;;;2026/3236;;;none;;;2026-12-07;;;proofs/pcs/group,security
+Ring-Bound Linkable Ring Signatures with Constant Online Cost;;;Yuanshao Liang;;;2026/3236;;;none;;;2026-12-07;;;security
 Compressing SNOVA Public Keys;;;Mustafa Solmaz, Talha Arıkan;;;2026/3234;;;none;;;2026-12-06;;;post-quantum,security
 LDLWE: An LWE-Based PKE/KEM Using Low-Density Lattice Codes;;;Reza hooshmand, Sajjad Alizadeh, Mohammad Sadegh Ahmadi;;;2026/3232;;;none;;;2026-12-06;;;post-quantum,security
 Blockchain Security before Full Post-Quantum Migration under Weakened ECDLP Assumptions;;;Süleyman Kardas, Mehmet Sabir Kiraz;;;2026/3230;;;none;;;2026-12-06;;;post-quantum,proofs/applications,proofs/pcs/group,proofs/pcs/hash,proofs/snark/group,proofs/snark/hash
@@ -748,7 +754,7 @@ A Primer on Dependency in Polynomial Product: Identify, Exploit, and Trim;;;Yiji
 EQuADiSE: Efficient Quantum-safe Adaptive Distributed Symmetric-key Encryption;;;Sayani Sinha, Sikhar Patranabis, Debdeep Mukhopadhyay;;;2026/799;;;none;;;2026-04-23;;;post-quantum,security
 Equivocal Broadcast Encryption: Adaptively-Secure Optimal Distributed Broadcast Encryption from Lattices;;;Rishab Goyal, Saikumar Yadugiri;;;2026/792;;;none;;;2026-04-22;;;post-quantum,security
 Secret-Carrying Puzzles and Garbled Circuits Optimized for Zero-knowledge Proofs;;;Debasish Ray Chawdhuri, Manoj Prabhakaran;;;2026/788;;;none;;;2026-04-21;;;proofs/snark
-Neural Leakage–based Cryptanalysis of LowMC with Linear Complexity;;;Kwangjo Kim;;;2026/785;;;none;;;2026-04-21;;;post-quantum,proofs/applications,proofs/zk-protocols
+Exact ReLU Realizations of LowMC: Functional Equivalence and Instrumented Activation-Based Key Recovery;;;Kwangjo Kim;;;2026/785;;;none;;;2026-04-21;;;proofs/zk-protocols
 Panther: Robust Hybrid KEM Combiners via Structural Splicing;;;Basker Palaniswamy, Paolo Palmieri;;;2026/781;;;none;;;2026-04-20;;;post-quantum,security
 Cobra: All-in-one for full-fledged defense — a hybrid nested KEM;;;Basker Palaniswamy, Paolo Palmieri;;;2026/778;;;none;;;2026-04-20;;;post-quantum,security
 Provably Secure Hybrid Inner Product and Boolean Masking via Composable Conversion;;;Jaeseung Han, Dong-Guk Han;;;2026/774;;;none;;;2026-04-20;;;security
