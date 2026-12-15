@@ -1,3 +1,18 @@
+FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies;;;Jianming Lin, Kaizhan Lin, Saiyu Wang, Chang-An Zhao, Yuhao Zheng;;;2026/3344;;;none;;;2026-12-13;;;post-quantum,security
+Anamorphic Cryptographic Functionalities: One Execution, Two Functionalities;;;Zhi Lu, Songfeng Lu, Jiaheng Zhang;;;2026/3343;;;none;;;2026-12-13;;;proofs,security
+Provable Security of FIDO2 in the UC Framework;;;Yuxuan Wang, You Lyu, Shengli Liu;;;2026/3337;;;none;;;2026-12-12;;;security
+Credential-Authorized Transparency Dictionaries from Native ECDSA P-384 Folding;;;Leandro Rometsch, Jonathan Heiss, Dominik Kaaser, Stefan Schulte;;;2026/3334;;;none;;;2026-12-12;;;proofs/applications,proofs/snark
+DECaMeL: Divisible E-Cash from Module Lattices;;;Václav Gregor, Yingfei Yan, Charles Olivier-Anclin, Pascal Lafourcade;;;2026/3329;;;none;;;2026-12-12;;;post-quantum,proofs
+DAG-Based Proofs for CNF Relations Revisited: Generalization and More;;;Gongxian Zeng, Shiyuan Xu, Xue Chen, Zhengan Huang, Yi Liu, Xiangle Liu, Siu Ming Yiu, Junzuo Lai;;;2026/3325;;;none;;;2026-12-12;;;proofs/zk-protocols
+FUSE: Linking Proximity-Tested Matrix Proofs to Circuit-Based Proofs of Transformer Inference;;;Kyeongtae Lee, Jihye Kim, Hyunok Oh;;;2026/3324;;;none;;;2026-12-12;;;proofs,security
+Formal Foundations for Verifiable Identifiers and the Trust Spanning Protocol;;;Arka Rai Choudhuri, Wenjing Chu, Sanjam Garg;;;2026/3322;;;none;;;2026-12-11;;;security
+Fast Prover Exponent VRFs from Integer Proof Systems;;;Yashvanth Kondi, Sriram Sridhar;;;2026/3318;;;none;;;2026-12-11;;;proofs
+zk-Rx: Privacy-Preserving e-Prescription Redemption with Patient Binding and Refill Enforcement;;;Satyam Krishna, Susil Kumar Mohanty, Shahriar Ebrahimi;;;2026/3314;;;none;;;2026-12-11;;;proofs/applications,proofs/snark/group
+Efficient Publicly Verifiable Multi-Exponentiation for Outsourcing Cryptographic Computation to Untrusted Helpers;;;The-Anh Ta, Sid Chi-Kin Chau;;;2026/3311;;;none;;;2026-12-11;;;proofs/applications
+A Note on the Security of Non-Deterministic Order-Preserving Encryption;;;Xinle Cao, Weiqi Feng, Jian Liu;;;2026/3305;;;none;;;2026-12-11;;;security
+SQIsignTriangle: Isogeny-based Signatures via Modular Degree Challenges;;;Bin Wang, Wei Yu, Tingyu Xing, Wenbiao Chen, Kaizhan Lin, Yi-Fu Lai, Jiaxuan Qu, XiuYu Qiu, Song Tian, Kunpeng Wang;;;2026/3293;;;none;;;2026-12-10;;;post-quantum,security
+T-LeOPaRd: Efficient Threshold Oblivious PRFs from Lattices;;;Muhammed F. Esgin, Jonathan Katz, Ron Steinfeld, Erkan Tairi, Hongxiao Wang;;;2026/3292;;;none;;;2026-12-10;;;post-quantum,proofs,security
+Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme;;;Amirhossein Khajehpour, Mohammadtaghi Badakhshan, Omid Bodaghi, Giuseppe Vitto;;;2026/3289;;;none;;;2026-12-09;;;post-quantum,proofs/pcs/lattice,proofs/snark/lattice,proofs/zkvm
 Algebraic Cryptanalysis of ZK-Friendly Hash Function Polocolo;;;Bo Xu, Xingwei Ren, Yongqiang Li, Ya Han, Mingsheng Wang;;;2026/3278;;;none;;;2026-12-09;;;proofs/snark
 EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging;;;Katina Thongvong, Nektarios Georgios Tsoutsos;;;2026/3269;;;none;;;2026-12-09;;;formal,post-quantum
 Quantum Cryptography without Entanglement;;;Minki Hhan, Tomoyuki Morimae, Keita Xagawa;;;2026/3268;;;none;;;2026-12-09;;;security
@@ -21,7 +36,7 @@ On the (In)Security of Zero-Knowledge Quantized Inference;;;Jiayi Xu, Chongyang 
 Hotwire: Linking zkVM Tables without Fingerprints;;;Quang Dao, Justin Thaler, Emile Wambsgans;;;2026/3226;;;none;;;2026-12-06;;;post-quantum,proofs/zkvm
 Limits on the Efficiency of Hash-Based Signatures;;;Naman Kumar;;;2026/3224;;;none;;;2026-12-05;;;post-quantum,security
 Foundations of Anamorphic Functional Encryption: Framework and Constructions;;;Nabanita Chakraborty, Ratna Dutta;;;2026/3221;;;none;;;2026-12-05;;;security
-OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256;;;Danilo Gligoroski;;;2026/3220;;;none;;;2026-12-05;;;proofs/zk-protocols,security
+OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256;;;Danilo Gligoroski;;;2026/3220;;;none;;;2026-12-05;;;formal,proofs/zk-protocols/group,security
 Don’t Prove ML-DSA, Rerandomize It: Device Binding for Post-Quantum Anonymous Credentials;;;Silvio Dragone, Sebastian Faller, Anja Lehmann, Vadim Lyubashevsky, Antonio Merino-Gallardo, Raphael Polig;;;2026/3219;;;none;;;2026-12-05;;;post-quantum,proofs/applications
 Batched-IBE: Standard Model, Standard Static Assumptions and More;;;Yihan Bao, Chang Xu, Liehuang Zhu, Fuchun Guo, Chuan Zhang, Hongyi Liu;;;2026/3217;;;none;;;2026-12-05;;;security
 SRD-HIBE: Hierarchical Identity-Based Encryption from Single NTRU Relations;;;Renjie Jin, Hengyi Luo, Jinrong Chen, Rongmao Chen, Yi Wang, Longjiang Qu;;;2026/3215;;;none;;;2026-12-05;;;post-quantum,security
@@ -90,7 +105,7 @@ How to Hash and Commit Real Values with Dynamic Precision;;;Binyi Chen, Yilei Ch
 Post-Quantum Anonymous Credentials and Blind Signatures from ML-DSA;;;Thibauld Feneuil, Killian Provin, Matthieu Rivain;;;2026/2961;;;none;;;2026-11-20;;;post-quantum,proofs/applications,proofs/iop/hash,proofs/zk-protocols/hash
 Does Witness Indistinguishability Require Cryptography?;;;Gal Arnon, Noam Mazor, Rafael Pass, Jad Silbak;;;2026/2957;;;none;;;2026-11-19;;;proofs/snark
 Complexity-Theoretic Consequences of Zero-Knowledge with Inefficient Simulation;;;Gal Arnon, Noam Mazor, Rafael Pass, Jad Silbak;;;2026/2956;;;none;;;2026-11-19;;;proofs
-A Note on the Unforgeability Hierarchy of Non-Interactive Threshold Signatures, with a Mechanisation in EasyCrypt;;;João Diogo Duarte;;;2026/2955;;;none;;;2026-11-19;;;formal
+Machine-Checked Relations Among Unforgeability Notions for Threshold Signatures;;;João Diogo Duarte;;;2026/2955;;;none;;;2026-11-19;;;formal
 LaTSEC: Lattice-Based Threshold Signatures with Native Non-Interactive Identifiable Abort and Compact Per-Party Storage;;;Muhammad Arzaki, Muhammed F. Esgin, Markku-Juhani O. Saarinen, Amin Sakzad, Ron Steinfeld;;;2026/2948;;;none;;;2026-11-19;;;post-quantum,proofs
 SPECTRA: Sensor Provenance and Execution Through Recursive Arguments;;;Marco Calipari, Paul Timke Contreras, Mohammad Hamad, Sebastian Steinhorst;;;2026/2947;;;none;;;2026-11-19;;;proofs/snark
 BOCCHI: Compact Blind SNARK via Malformation-Tolerant Ciphertext Aggregation;;;Ye Yu, Kexi Huang;;;2026/2946;;;none;;;2026-11-19;;;proofs/iop/hash,proofs/snark/hash
