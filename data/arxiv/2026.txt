@@ -1,3 +1,6 @@
+Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;none;;;2026-12-15;;;post-quantum,proofs/zk-protocols/lattice,security
+Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework;;;Heidi Howard, Chris Jensen, Amaury Chamayou, Edward Ashton;;;2612.24719;;;none;;;2026-12-15;;;formal
+ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge;;;Sirui Shen, Emily Yu, Chenglu Jin;;;2612.24596;;;none;;;2026-12-15;;;proofs/zk-protocols
 How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols;;;Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh;;;2612.22955;;;none;;;2026-12-14;;;security
 Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing;;;Filippo Scaramuzza, Roya Nasiri, Cristoffer Leite, Damian A. Tamburri;;;2612.22355;;;none;;;2026-12-14;;;proofs/snark
 ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;none;;;2026-12-14;;;post-quantum,proofs/snark/lattice

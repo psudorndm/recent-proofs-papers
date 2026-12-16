@@ -10,6 +10,7 @@ Fast Prover Exponent VRFs from Integer Proof Systems;;;Yashvanth Kondi, Sriram S
 zk-Rx: Privacy-Preserving e-Prescription Redemption with Patient Binding and Refill Enforcement;;;Satyam Krishna, Susil Kumar Mohanty, Shahriar Ebrahimi;;;2026/3314;;;none;;;2026-12-11;;;proofs/applications,proofs/snark/group
 Efficient Publicly Verifiable Multi-Exponentiation for Outsourcing Cryptographic Computation to Untrusted Helpers;;;The-Anh Ta, Sid Chi-Kin Chau;;;2026/3311;;;none;;;2026-12-11;;;proofs/applications
 A Note on the Security of Non-Deterministic Order-Preserving Encryption;;;Xinle Cao, Weiqi Feng, Jian Liu;;;2026/3305;;;none;;;2026-12-11;;;security
+From Sail Bytes to ELF Bytes: End-to-End Constant-Time X25519 on RV64IM;;;Keiya Komine;;;2026/3295;;;none;;;2026-12-10;;;formal
 SQIsignTriangle: Isogeny-based Signatures via Modular Degree Challenges;;;Bin Wang, Wei Yu, Tingyu Xing, Wenbiao Chen, Kaizhan Lin, Yi-Fu Lai, Jiaxuan Qu, XiuYu Qiu, Song Tian, Kunpeng Wang;;;2026/3293;;;none;;;2026-12-10;;;post-quantum,security
 T-LeOPaRd: Efficient Threshold Oblivious PRFs from Lattices;;;Muhammed F. Esgin, Jonathan Katz, Ron Steinfeld, Erkan Tairi, Hongxiao Wang;;;2026/3292;;;none;;;2026-12-10;;;post-quantum,proofs,security
 Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme;;;Amirhossein Khajehpour, Mohammadtaghi Badakhshan, Omid Bodaghi, Giuseppe Vitto;;;2026/3289;;;none;;;2026-12-09;;;post-quantum,proofs/pcs/lattice,proofs/snark/lattice,proofs/zkvm
@@ -296,7 +297,7 @@ DAVINCI: A Decentralized Cryptographic Voting Protocol;;;Pau Escrich, Marta Bell
 Natural Barriers to Quantum Extraction: On the Post-Quantum (In)security of (O)EKE and Masny-Rindal OT;;;James Bartusek, Jake Januzelli;;;2026/2280;;;none;;;2026-09-30;;;post-quantum,security
 Non-Interactive Atomic Swaps from Standard Signatures: Lower Bounds and Constructions;;;Xiangyu Liu, Riccardo Zanotto, Vassilis Zikas;;;2026/2277;;;none;;;2026-09-30;;;security
 Concurrently secure variants of blind (Okamoto-)Schnorr signatures;;;Georg Fuchsbauer, Fabian Regen, Levente Sulyok;;;2026/2276;;;none;;;2026-09-30;;;security
-zk-BAN: An efficient anonymous blocklisting system with signature-based revocation;;;Kosei Akama, Yoshimichi Nakatsuka, Koichi Moriyama, Keisuke Uehara;;;2026/2274;;;none;;;2026-09-30;;;proofs
+zk-BAN: An Anonymous Blocklisting System with Efficient Non-Revocation Proving;;;Kosei Akama, Yoshimichi Nakatsuka, Koichi Moriyama, Keisuke Uehara;;;2026/2274;;;none;;;2026-09-30;;;proofs
 UC PAKE and Concrete Security;;;Tingfei Feng, Jiayu Xu;;;2026/2270;;;none;;;2026-09-29;;;security
 Kopis: A KEM for Obfuscation;;;Andrea Basso, Michael Rosenberg;;;2026/2268;;;none;;;2026-09-29;;;formal,post-quantum
 Impersonation Resilience of Subversion-Resilient UC Protocols;;;Paula Arnold, Sebastian Berndt, Jörn Müller-Quade, Astrid Ottenhues, Johannes Ottenhues;;;2026/2267;;;none;;;2026-09-29;;;security
