@@ -1,3 +1,6 @@
+Assumption Cut Sets for Hybrid Cryptography: Common Causes Inside the Post-Quantum Standards;;;Rafael Souza;;;2026/3352;;;none;;;2026-12-13;;;formal,post-quantum
+Chosen-Ciphertext Secure Flexible Broadcast Encryption;;;Kyosuke Yamashita;;;2026/3350;;;none;;;2026-12-13;;;security
+AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents;;;Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh;;;2026/3349;;;none;;;2026-12-13;;;proofs
 FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies;;;Jianming Lin, Kaizhan Lin, Saiyu Wang, Chang-An Zhao, Yuhao Zheng;;;2026/3344;;;none;;;2026-12-13;;;post-quantum,security
 Anamorphic Cryptographic Functionalities: One Execution, Two Functionalities;;;Zhi Lu, Songfeng Lu, Jiaheng Zhang;;;2026/3343;;;none;;;2026-12-13;;;proofs,security
 Provable Security of FIDO2 in the UC Framework;;;Yuxuan Wang, You Lyu, Shengli Liu;;;2026/3337;;;none;;;2026-12-12;;;security
@@ -29,7 +32,7 @@ Verified but Vacuous: Lessons from Formalizing the XOR-then-MAC Combiner with an
 If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;none;;;2026-12-07;;;post-quantum,proofs,security
 E$\ell\ell$Poly: On $\ell-$Polynomials for Isogeny-based Cryptography and zk-SNARKs;;;Mohamadou Sall, M. Anwar Hasan;;;2026/3241;;;none;;;2026-12-07;;;post-quantum,proofs/snark/group
 Preservation of Speculative Constant-Time across Library Boundaries;;;H.M. Yousuf, Rifat Ahmed;;;2026/3240;;;none;;;2026-12-07;;;formal
-Ring-Bound Linkable Ring Signatures with Constant Online Cost;;;Yuanshao Liang;;;2026/3236;;;none;;;2026-12-07;;;security
+Ring-Bound Linkable Ring Signatures with Constant Online Cost;;;Yuanshao Liang;;;2026/3236;;;none;;;2026-12-07;;;proofs/pcs/group,security
 Compressing SNOVA Public Keys;;;Mustafa Solmaz, Talha Arıkan;;;2026/3234;;;none;;;2026-12-06;;;post-quantum,security
 LDLWE: An LWE-Based PKE/KEM Using Low-Density Lattice Codes;;;Reza hooshmand, Sajjad Alizadeh, Mohammad Sadegh Ahmadi;;;2026/3232;;;none;;;2026-12-06;;;post-quantum,security
 Blockchain Security before Full Post-Quantum Migration under Weakened ECDLP Assumptions;;;Süleyman Kardas, Mehmet Sabir Kiraz;;;2026/3230;;;none;;;2026-12-06;;;post-quantum,proofs/applications,proofs/pcs/group,proofs/pcs/hash,proofs/snark/group,proofs/snark/hash

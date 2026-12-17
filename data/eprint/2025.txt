@@ -75,7 +75,7 @@ Threshold Batched Identity-Based Encryption from Pairings in the Plain Model;;;J
 Tag Functions and Their Applications to Lattice-based Signatures and IBEs — Compact Designs and Tighter Security;;;Parhat Abla;;;2025/2100;;;none;;;2025-11-15;;;post-quantum,security
 A Lattice-based Designated Verifier zkSNARK from Standard Assumptions;;;Mohammad Sadegh Ahmadi, Taraneh Eghlidos, Behzad Abdolmaleki, Ngoc Khanh Nguyen;;;2025/2099;;;none;;;2025-11-14;;;post-quantum,proofs/pcs/lattice,proofs/snark/lattice,security
 Optical computing of zero-knowledge proof with single-pixel imaging;;;Wei Huang, Shuming Jiao, Huichang Guan, Huisi Miao, Chao Wang;;;2025/2098;;;none;;;2025-11-14;;;proofs
-Hash-Based Blind Signatures: First Steps;;;Javier Herranz, Hugo Louiso;;;2025/2097;;;none;;;2025-11-14;;;post-quantum,security
+Hash-Based Blind (Multi)Signatures;;;Diego de Estrada, Javier Herranz, Hugo Louiso;;;2025/2097;;;none;;;2025-11-14;;;post-quantum,security
 Vega: Low-Latency Zero-Knowledge Proofs over Existing Credentials;;;Darya Kaviani, Srinath Setty;;;2025/2094;;;none;;;2025-11-14;;;proofs/applications,proofs/snark
 Lore: An LWE-based Key Encapsulation Mechanism with Variable Modulus and CRT Compression;;;Zhongxiang Zheng, Anyu Wang, Chunhuan Zhao, Guangwu Xu, Zhengtao Jiang, Sibo Feng, Zhichen Yan, Shuang Sun, Xiaoyun Wang;;;2025/2093;;;none;;;2025-11-14;;;post-quantum,security
 Efficient and Proof-of-Useful-Work Friendly Local-Search for Distributed Consensus;;;Matthias Fitzi, Aggelos Kiayias, Laurent Michel, Giorgos Panagiotakos, Alexander Russell;;;2025/2091;;;none;;;2025-11-13;;;security

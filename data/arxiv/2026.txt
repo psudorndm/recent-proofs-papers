@@ -1,3 +1,4 @@
+Quantum Position-Verification in the Plane;;;Serge Fehr, Dominique Unruh;;;2612.25565;;;none;;;2026-12-15;;;security
 Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;none;;;2026-12-15;;;post-quantum,proofs/zk-protocols/lattice,security
 Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework;;;Heidi Howard, Chris Jensen, Amaury Chamayou, Edward Ashton;;;2612.24719;;;none;;;2026-12-15;;;formal
 ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge;;;Sirui Shen, Emily Yu, Chenglu Jin;;;2612.24596;;;none;;;2026-12-15;;;proofs/zk-protocols
