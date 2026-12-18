@@ -1,3 +1,6 @@
+ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models;;;Xiaoyu Li, Zongzheng Zheng, Zheng Gao, Penghao Jiang, Jiaojiao Jiang, Yulei Sui, Jiankun Hu;;;2612.28856;;;none;;;2026-12-17;;;proofs/snark/group
+UCFX: Effects and Handlers for Universal Composability;;;Jesse Sigal, Danel Ahman, Pooya Farshim, Dylan Kerr, Markulf Kohlweiss, Sam Lindley, Sabine Oechsner;;;2612.28785;;;none;;;2026-12-17;;;security
+Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning;;;Md Newaz Alam, Jing Huey Khor, Nicholas Cheah Yet P'ng, Siow Yong Low, Michail Sidorov;;;2612.28331;;;none;;;2026-12-17;;;formal
 Quantum Position-Verification in the Plane;;;Serge Fehr, Dominique Unruh;;;2612.25565;;;none;;;2026-12-15;;;security
 Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;none;;;2026-12-15;;;post-quantum,proofs/zk-protocols/lattice,security
 Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework;;;Heidi Howard, Chris Jensen, Amaury Chamayou, Edward Ashton;;;2612.24719;;;none;;;2026-12-15;;;formal

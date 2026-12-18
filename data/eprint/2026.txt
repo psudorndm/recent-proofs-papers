@@ -442,7 +442,7 @@ Anonymous Attribute-Based Signcryption: Definitions, Constructions, and Applicat
 LatticeBlindFold: A Lattice-Based Analogue of NovaBlindFold;;;Luca Dall'Ava;;;2026/1857;;;none;;;2026-09-01;;;post-quantum,proofs/applications,proofs/iop/hash,proofs/iop/lattice,proofs/snark/hash,proofs/snark/lattice,proofs/zk-protocols/hash,proofs/zk-protocols/lattice,proofs/zkvm
 Delegatable Anonymous Credentials from Legacy Credentials using Recursive zk-SNARKs;;;Leandro Rometsch, Philipp-Florens Lehwalder, Sebastian Faust, Stefan Schulte;;;2026/1855;;;none;;;2026-09-01;;;proofs/applications,proofs/snark/group
 Automated Reasoning for Indistinguishability in the CCSA;;;Simon Jeanteur, Laura Kovács, Matteo Maffei, Michael Rawson;;;2026/1853;;;none;;;2026-09-01;;;formal
-Jacobian Diagnostics for Under-Constrained Zero-Knowledge Circuits;;;Vijaykumar Singh;;;2026/1852;;;none;;;2026-09-01;;;proofs/snark
+Jacobian Diagnostics for Under-Constrained Zero-Knowledge Circuits;;;Vijaykumar Singh;;;2026/1852;;;none;;;2026-09-01;;;proofs
 Lattice-based NIKE with optimal tightness;;;Roman Langrehr, Si An Oliver Tran;;;2026/1845;;;none;;;2026-08-31;;;post-quantum,security
 Arion: Arithmetization-Oriented Hashing for Zero-Knowledge Proof Systems;;;Luca Campa, Arnab Roy, Matthias Johann Steiner, Stefano Trevisani;;;2026/1842;;;none;;;2026-08-31;;;proofs/snark/group
 Quasar: A Field-Agnostic Polynomial Commitment Scheme with Polylogarithmic Verification from Quasi-Abelian Codes;;;Yuhao Jia, Zhe Li, Chaoping Xing, Yizhou Yao, Chen Yuan;;;2026/1839;;;none;;;2026-08-31;;;proofs/pcs/code,proofs/pcs/hash,proofs/snark/code,proofs/snark/hash
