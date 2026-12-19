@@ -428,7 +428,7 @@ A Theoretical Perspective on the Formal Verification of IoT Protocols Using LTL 
 Shorter VOLE-in-the-Head-based Signatures from Vector Semi-Commitment;;;Seongkwang Kim, Byeonghak Lee, Mincheol Son;;;2025/1077;;;none;;;2025-06-09;;;post-quantum,proofs/zk-protocols,security
 Secure and Practical Cold (and Hot) Staking;;;Mario Larangeira;;;2025/1075;;;none;;;2025-06-09;;;security
 LAPWN: A Lightweight User–Server Authentication Protocol for Wireless Networks;;;Sajjad Alizadeh, Reza Hooshmand;;;2025/1073;;;none;;;2025-06-08;;;formal
-Zeus: Defending against Fee Stealing and Griefing Attacks in Multi-Hop Payments;;;Jingyu Liu, Yingjie Xue, Di Wu, Jian Liu, Xuechao Wang;;;2025/1070;;;none;;;2025-06-07;;;security
+Zeus: Demystifying Fee Security in Multi-Hop Payment;;;Jingyu Liu, Yingjie Xue, Di Wu, Jian Liu, Xuechao Wang;;;2025/1070;;;none;;;2025-06-07;;;security
 Achieving Blockchain-Secured Cryptographic Primitives from Signature-Based Witness Encryption;;;Lev Stambler;;;2025/1064;;;none;;;2025-06-06;;;security
 TrafficProof: Privacy-Preserving Reliable Traffic Information Sharing in Social Internet of Vehicles;;;Stefan Dziembowski, Shahriar Ebrahimi, Parisa Hassanizadeh, Susil Kumar Mohanty;;;2025/1062;;;none;;;2025-06-06;;;proofs/applications
 On the Adaptive Security of FROST;;;Elizabeth Crites, Jonathan Katz, Chelsea Komlo, Stefano Tessaro, Chenzhi Zhu;;;2025/1061;;;none;;;2025-06-06;;;security
