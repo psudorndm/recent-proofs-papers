@@ -1,3 +1,17 @@
+Formal Semantics for the Tamarin Prover's Language in Lean, enabling Effective Proof Methods and Tamarin Proof Certification;;;Cas Cremers, Kevin Milner, Théophile Wallez;;;2026/3385;;;none;;;2026-12-15;;;formal
+zkAFig: Zero-Knowledge Content Compliance for End-to-End Encrypted Images;;;Zhi Lu;;;2026/3381;;;none;;;2026-12-15;;;proofs
+QRMVL: Bounded-State Hash-Based Signatures for Bitcoin with a Stateless Fallback;;;Eunji (Karin) Lee;;;2026/3380;;;none;;;2026-12-15;;;post-quantum,security
+LiSTEn: Lattice-Based Silent Threshold Encryption from Programmable Secret Sharing;;;Jiahao Xuan, Amin Sakzad, Ron Steinfeld, Muhammed F. Esgin;;;2026/3379;;;none;;;2026-12-15;;;post-quantum,security
+AESpresso: Shorter VOLEitH-based Signatures from AES;;;Boyuan Gao, Weihan Li, Zongyang Zhang, Jianwei Liu, Cheng Hong;;;2026/3378;;;none;;;2026-12-15;;;post-quantum,proofs/zk-protocols/lattice
+Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication;;;Renas Bacho, Pierpaolo Della Monica, Xicheng Wan;;;2026/3374;;;none;;;2026-12-14;;;proofs/applications,security
+VERITAS: Verifiable Efficient Ring-native Inference Transformation in Algebraic Subspaces;;;Samira Carolina Oliva Madrigal, Çetin Kaya Koç;;;2026/3373;;;none;;;2026-12-14;;;proofs/iop,proofs/snark
+Coterie: Hidden-Target Broadcast;;;Harry Roberts;;;2026/3372;;;none;;;2026-12-14;;;security
+Efficient Seed-Knowledge Circuits for Ed25519: Exception-Free Affine Windows;;;Yugo Fujii;;;2026/3371;;;none;;;2026-12-14;;;post-quantum,proofs/iop/hash
+ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2026/3365;;;none;;;2026-12-14;;;post-quantum,proofs/snark/lattice
+Non-Interactive Threshold Structure-Preserving Signatures on Equivalence Classes;;;Sherman S. M. Chow, Kiran Deep Ghosh, Bart Preneel, Mahdi Sedaghat, Daniel Slamanig;;;2026/3364;;;none;;;2026-12-14;;;proofs/applications,proofs/zk-protocols/group
+O-HPCC: Single-Cycle-per-Round Masking of Lightweight Block Ciphers at Arbitrary Order;;;Frederik Reiter, Amir Moradi;;;2026/3363;;;none;;;2026-12-14;;;security
+3T-DSS: Enabling Lattice-Based Homomorphic Signatures for Arithmetic Circuits with Standard Security and High Efficiency;;;Jinpeng Hou, Yansong Gao, Xinyi Huang, Anmin Fu, Willy Susilo;;;2026/3357;;;none;;;2026-12-14;;;post-quantum,proofs,security
+Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2026/3356;;;none;;;2026-12-14;;;post-quantum,security
 Assumption Cut Sets for Hybrid Cryptography: Common Causes Inside the Post-Quantum Standards;;;Rafael Souza;;;2026/3352;;;none;;;2026-12-13;;;formal,post-quantum
 Chosen-Ciphertext Secure Flexible Broadcast Encryption;;;Kyosuke Yamashita;;;2026/3350;;;none;;;2026-12-13;;;security
 AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents;;;Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh;;;2026/3349;;;none;;;2026-12-13;;;proofs
