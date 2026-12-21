@@ -1,3 +1,10 @@
+Non-Amortizable Arguments;;;Dan Boneh, Joseph Bonneau, Jessica Chen, Zachary DeStefano, William Wang, Lucas Xia;;;2026/3402;;;none;;;2026-12-15;;;proofs/iop/group,proofs/snark/group,proofs/zkvm,security
+Improving Confidential Transfers for Multi-Purpose Tokens on the XRP Ledger: Unified and Compact Proofs and Key Rotation;;;Murat Cenk, Aanchal Malhotra, Tess Dore, Joseph Ayo Akinyele;;;2026/3397;;;none;;;2026-12-15;;;proofs/zk-protocols/group,security
+Short(er) Signatures from Diffie Hellman Assumptions;;;Dario Catalano, Valentina Frasca, Emanuele Giunta;;;2026/3396;;;none;;;2026-12-15;;;security
+When Two Keys Become One: Reflection Attacks on XOR-Combined Key Exchange;;;Bhabani Sankar Das;;;2026/3394;;;https://github.com/007bsd/xor-combiner-artifact;;;2026-12-15;;;security
+Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2026/3392;;;none;;;2026-12-15;;;post-quantum,proofs/snark/lattice
+Efficient Elliptic-Curve Cryptography in R1CS over Almost Arbitrary Curves;;;Nicolas Huber, Ralf Küsters, Pascal Reisert, Felix Röhr;;;2026/3390;;;none;;;2026-12-15;;;proofs/applications,proofs/snark/group
+Rich Preprocessing for MPC-in-the-Head: Practical Mixed-Domain Proofs with Applications to Post-Quantum Bitcoin Custody;;;Yehuda Lindell, Gil Segev;;;2026/3387;;;none;;;2026-12-15;;;post-quantum,proofs/zk-protocols/group
 Formal Semantics for the Tamarin Prover's Language in Lean, enabling Effective Proof Methods and Tamarin Proof Certification;;;Cas Cremers, Kevin Milner, Théophile Wallez;;;2026/3385;;;none;;;2026-12-15;;;formal
 zkAFig: Zero-Knowledge Content Compliance for End-to-End Encrypted Images;;;Zhi Lu;;;2026/3381;;;none;;;2026-12-15;;;proofs
 QRMVL: Bounded-State Hash-Based Signatures for Bitcoin with a Stateless Fallback;;;Eunji (Karin) Lee;;;2026/3380;;;none;;;2026-12-15;;;post-quantum,security

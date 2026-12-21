@@ -1,3 +1,9 @@
+4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP);;;Ritam Bhaumik;;;2612.31358;;;none;;;2026-12-18;;;post-quantum,security
+Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine;;;Elias X. Huber, Becca Verghese, Matthieu Croci, Michael Kasper, Marco Tomamichel, Ernest Y. -Z. Tan, Ian George;;;2612.30233;;;https://github.com/fraunhofersg/certiqs-key;;;2026-12-18;;;formal,security
+Short Non-Interactive Proofs for Time-Space Computations;;;Ryan Williams, Zoe Xi;;;2612.30022;;;none;;;2026-12-18;;;proofs
+Precision and Query Complexity in Approximate Verification;;;Rayne Holland, Jason Xue;;;2612.29891;;;none;;;2026-12-18;;;proofs
+Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves;;;T. J. Barton;;;2612.29654;;;https://github.com/ProjectDXAI/math;;;2026-12-17;;;formal,proofs
+SNARKUNSAT: Verifiable UNSAT at Scale;;;Ashwin Karthikeyan, Kuldeep S. Meel, Anwar Hithnawi;;;2612.29563;;;none;;;2026-12-17;;;formal,proofs/snark
 ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models;;;Xiaoyu Li, Zongzheng Zheng, Zheng Gao, Penghao Jiang, Jiaojiao Jiang, Yulei Sui, Jiankun Hu;;;2612.28856;;;none;;;2026-12-17;;;proofs/snark/group
 UCFX: Effects and Handlers for Universal Composability;;;Jesse Sigal, Danel Ahman, Pooya Farshim, Dylan Kerr, Markulf Kohlweiss, Sam Lindley, Sabine Oechsner;;;2612.28785;;;none;;;2026-12-17;;;security
 Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning;;;Md Newaz Alam, Jing Huey Khor, Nicholas Cheah Yet P'ng, Siow Yong Low, Michail Sidorov;;;2612.28331;;;none;;;2026-12-17;;;formal
