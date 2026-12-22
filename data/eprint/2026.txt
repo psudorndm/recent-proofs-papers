@@ -1,3 +1,28 @@
+CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures;;;Tran Ngo, Edoardo Persichetti, Freeman Slaughter;;;2026/3482;;;none;;;2026-12-19;;;post-quantum,proofs,security
+Pluggable Anonymous Credentials;;;Jan Bobolz, Jesus Diaz, Markulf Kohlweiss, Meghna Sengupta;;;2026/3479;;;none;;;2026-12-19;;;proofs/applications
+Binary Jolt: Fast Post-Quantum Proofs for RISC-V over Binary Fields;;;Quang Dao, Alberto Centelles Hidalgo, Michael Zhu, Markos Gheorgiades, Andrew Tretyakov, Alexander Frolov, Justin Thaler;;;2026/3477;;;none;;;2026-12-19;;;post-quantum,proofs/iop,proofs/zkvm,security
+LLMs are Zero-Shot Cryptographic Protocol Verifiers;;;François Hublet, Ahmed Bouhoula, Xenia Hofmeier, Felix Linker, David Basin;;;2026/3467;;;none;;;2026-12-18;;;formal
+Constructing Extractable Polynomial Commitments with Sublinear Opening Time;;;Matteo Campanelli, Ignacio Cascudo, Dario Fiore, Siva Maradana, Mahak Pancholi;;;2026/3463;;;none;;;2026-12-18;;;proofs/pcs
+A Universal Distributed Setup;;;Damiano Abram, Peter Scholl;;;2026/3461;;;none;;;2026-12-18;;;security
+A Tale of Two Worlds of Universal Composability;;;Céline Chevalier, Ralf Küsters, Daniel Rausch, Éric Sageloli;;;2026/3460;;;none;;;2026-12-18;;;formal,security
+Logarithmic-Query Information-Theoretic PIR and Short-Key Full-Threshold Distributed Point Functions from PRGs;;;Yiping Liu;;;2026/3459;;;none;;;2026-12-18;;;formal,security
+Detailed Analysis of the Properties of Polocolo and Full-Round Distinguishers;;;Baptiste Daumen, Léo Perrin, Yann Rotella;;;2026/3458;;;none;;;2026-12-18;;;proofs
+Improved Statistically Private Re-Randomization over Cyclotomic Rings with an Application to ZK-SNARGs;;;Nam Hoai Le, Veronika Kuchta;;;2026/3456;;;none;;;2026-12-18;;;proofs/snark/lattice
+SQUID: Efficient Verifiable FHE Beyond RNS;;;Jules Dumezy, Jean-Philippe Bossuat, Pierre-Emmanuel Clet, Olive Chakraborty, Aymen Boudguiga;;;2026/3455;;;none;;;2026-12-18;;;proofs/iop/hash
+Marten: Leaner Zero-Knowledge Functional Elementary Databases;;;Xiangyu Kong, Xinxuan Zhang, Min Zhang, Hongxu Yi, Hongbo Wang, Yi Deng, Yu Chen;;;2026/3453;;;none;;;2026-12-18;;;proofs
+Tiercel: Three-Party Threshold Falcon with Distributed Key Generation and Key Derivation;;;Baokun Li, Junyi Sun, Guangfu Zeng, Junqing Xiao;;;2026/3449;;;none;;;2026-12-18;;;post-quantum,security
+Galactic Algorithms Are Formalized Rube Goldberg Machines;;;Raullen Chai, Xinxin Fan;;;2026/3447;;;none;;;2026-12-18;;;formal
+The Multiplicative Complexity of Product-Sumcheck;;;Tianyi Ma, Yuncong Zhang, Yuanzhuo Yu, Shi-Feng Sun;;;2026/3446;;;none;;;2026-12-18;;;proofs/iop
+Systematic Cryptanalysis of Pairing-Free Identity-based Aggregate Signatures;;;Zhiyuan Sui, Hengyue Jia, Yujiao Sun, Fagen Li, Yining Liu;;;2026/3435;;;none;;;2026-12-17;;;security
+Non-Interactive Zero-Knowledge Proofs for Machine Learning Attestation and Accountability;;;Olta Bytyci, Nora Khayata, Thomas Schneider;;;2026/3434;;;none;;;2026-12-17;;;proofs/zk-protocols
+Succinct Lattice-Based Polynomial Commitments with Straight-Line Extractability;;;Varun Maram, Ngoc Khanh Nguyen, George O’Rourke;;;2026/3433;;;none;;;2026-12-17;;;post-quantum,proofs/pcs/lattice
+Importable Anonymity: Broadcast Group-Uniform Credentials for Post-Quantum EUDIW;;;Pauli Pauna;;;2026/3431;;;none;;;2026-12-17;;;post-quantum,proofs/applications
+Tight Time-Space Trade-Offs for Product-Sumcheck;;;Yuncong Zhang, Tianyi Ma, Shi-Feng Sun;;;2026/3427;;;none;;;2026-12-17;;;proofs/iop,proofs/snark,proofs/zkvm
+FlexRP: Fast Transparent Range Proofs for Arbitrary Ranges;;;Ning Chen, Shihui Fu, Zongqian Zhou;;;2026/3424;;;none;;;2026-12-17;;;proofs/applications
+Chosen-Ciphertext Security from Hinted-Plaintext-Checking in the Standard Model;;;Laurin Benz, Michael Klooß, Marcel Tiepelt;;;2026/3413;;;none;;;2026-12-16;;;post-quantum,security
+Transparent Constant-Size Range Proofs in Hidden-Order Groups;;;Shihui Fu;;;2026/3412;;;none;;;2026-12-16;;;proofs/applications,security
+Systematizing Zero-Knowledge Blockchain Interoperability Protocols;;;Dušan Morháč, Jonathan Heiß, Stefan Schulte, Ivan Homoliak, Kristián Košťál;;;2026/3411;;;none;;;2026-12-16;;;proofs/applications
+Efficient Fully Dynamic Bicameral and Auditably Private Signatures from Symmetric Primitives;;;Yanhong Xu, Ying Ouyang, Deng Tang;;;2026/3408;;;none;;;2026-12-16;;;post-quantum,proofs/zk-protocols/hash,proofs/zk-protocols/lattice,security
 Non-Amortizable Arguments;;;Dan Boneh, Joseph Bonneau, Jessica Chen, Zachary DeStefano, William Wang, Lucas Xia;;;2026/3402;;;none;;;2026-12-15;;;proofs/iop/group,proofs/snark/group,proofs/zkvm,security
 Improving Confidential Transfers for Multi-Purpose Tokens on the XRP Ledger: Unified and Compact Proofs and Key Rotation;;;Murat Cenk, Aanchal Malhotra, Tess Dore, Joseph Ayo Akinyele;;;2026/3397;;;none;;;2026-12-15;;;proofs/zk-protocols/group,security
 Short(er) Signatures from Diffie Hellman Assumptions;;;Dario Catalano, Valentina Frasca, Emanuele Giunta;;;2026/3396;;;none;;;2026-12-15;;;security

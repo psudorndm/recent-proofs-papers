@@ -250,7 +250,7 @@ Crowd Verifiable Zero-Knowledge and End-to-end Verifiable Multiparty Computation
 Reputable List Curation from Decentralized Voting;;;Elizabeth C. Crites, Mary Maller, Sarah Meiklejohn, Rebekah Mercer;;;2020/709;;;none;;;2020-06-14;;;security
 Tight Quantum Time-Space Tradeoffs for Function Inversion;;;Kai-Min Chung, Siyao Guo, Qipeng Liu, Luowen Qian;;;2020/693;;;none;;;2020-06-10;;;post-quantum,security
 Optimizing Inner Product Masking Scheme by A Coding Theory Approach;;;Wei Cheng, Sylvain Guilley, Claude Carlet, Sihem Mesnager, Jean-Luc Danger;;;2020/692;;;none;;;2020-06-09;;;security
-Lin2-Xor Lemma: an OR-proof that leads to the membership proof and signature;;;Anton A. Sokolov;;;2020/688;;;none;;;2020-06-09;;;proofs
+Lin2-Xor Lemma: an OR-proof that leads to the membership proof and signature;;;Anton A. Sokolov;;;2020/688;;;none;;;2020-06-09;;;post-quantum,proofs/zk-protocols/group,security
 Succinct Diophantine-Satisfiability Arguments;;;Patrick Towa, Damien Vergnaud;;;2020/682;;;none;;;2020-06-09;;;proofs
 BETA: Biometric Enabled Threshold Authentication;;;Shashank Agrawal, Saikrishna Badrinarayanan, Payman Mohassel, Pratyay Mukherjee, Sikhar Patranabis;;;2020/679;;;none;;;2020-06-09;;;proofs/zk-protocols,security
 An airdrop that preserves recipient privacy;;;Riad S. Wahby, Dan Boneh, Christopher Jeffrey, Joseph Poon;;;2020/676;;;none;;;2020-06-08;;;proofs/applications
