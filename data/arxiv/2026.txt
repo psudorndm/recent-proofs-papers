@@ -1,3 +1,7 @@
+hierPSI: Privacy-Preserving Threat Intelligence Sharing via Hierarchical Private Set Intersection;;;Muhamad Felemban;;;2612.36328;;;none;;;2026-12-22;;;security
+Quantum Bitcoin: Quantum Work with Classical Verification;;;Mohammed Barhoush, Ramis Movassagh;;;2612.36291;;;none;;;2026-12-22;;;post-quantum,security
+Gravity as a side channel in quantum key distribution;;;Moustafa Ismail, David Mattingly;;;2612.35934;;;none;;;2026-12-21;;;security
+Machine-Checked Security and Correctness Verification of the pKVM Hypervisor;;;Xuheng Li, Elaine Li, Jason Nieh;;;2612.35739;;;none;;;2026-12-21;;;formal,proofs
 Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing;;;Giovanni Mazzeo, Giovanni Maria Cristiano, Kyle Habib, Faisal Mehrban;;;2612.34087;;;none;;;2026-12-21;;;proofs
 Inevitable Knowledge in Communication Complexity and the LOCAL Model;;;Ofer Grossman, Tomer Grossman, Moni Naor, Jonathan Shulman;;;2612.33714;;;none;;;2026-12-20;;;proofs
 Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants;;;Rabimba Karanjai, Yang Lu, Wujie Xiong, David Yu, Lei Xu, Weidong Shi;;;2612.33442;;;none;;;2026-12-20;;;formal

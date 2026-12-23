@@ -1,3 +1,25 @@
+Incrementally Verifiable Computation in the Random Oracle Model;;;Ziyi Guan;;;2026/3552;;;none;;;2026-12-22;;;proofs/snark,security
+One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors;;;Dario Catalano, Valentina Frasca, Emanuele Giunta;;;2026/3551;;;none;;;2026-12-22;;;post-quantum,security
+A Forking Lemma for the Quantum Random Oracle Model;;;Thomas Attema, Serge Fehr, Yu-Hsuan Huang;;;2026/3549;;;none;;;2026-12-22;;;post-quantum,security
+Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt;;;João Diogo Duarte;;;2026/3548;;;none;;;2026-12-22;;;formal
+EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era;;;Lev Soukhanov, Yaroslav Rebenko, Muhammad El Gebali, Mikhail Komarov, Handan Kilinc-Alper, Michel Abdalla, Patrick Towa, Markus Schofnegger, Nicholas Brandt;;;2026/3547;;;none;;;2026-12-22;;;post-quantum,proofs/snark/group,proofs/snark/hash
+Optimally Succinct OT from RSA and Pairings, with Applications to Laconic PSI;;;Elette Boyle, Niv Gilboa, Yuval Ishai, Lisa Kohl, Peter Scholl, Yaxin Tu;;;2026/3545;;;none;;;2026-12-22;;;security
+Reed-Solomon List Size Bounds Beyond the Johnson Radius and Shorter Proofs for Multilinear Polynomial Commitments;;;Yuhao Jia, Chaoping Xing, Chen Yuan, Jielong Zhang, Ruiqi Zhu;;;2026/3544;;;none;;;2026-12-22;;;proofs/iop/code,proofs/iop/hash,proofs/pcs/code,proofs/pcs/hash
+Dovetail: Efficient Aggregation of ML-DSA Signatures;;;Alberto Centelles, Quang Dao, Justin Thaler;;;2026/3543;;;none;;;2026-12-22;;;post-quantum,proofs/snark/group,proofs/snark/lattice,security
+Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments;;;Quang Dao, Markos Georghiades, Amirhossein Khajehpour, Alberto Centelles, Omid Bodaghi, Giuseppe Vitto, Mohammadtaghi Badakhshan, Fengrun Liu, Jiapeng Zhang, Justin Thaler;;;2026/3534;;;none;;;2026-12-22;;;post-quantum,proofs/iop/group,proofs/iop/lattice,proofs/pcs/group,proofs/pcs/lattice,proofs/snark/group,proofs/snark/lattice,proofs/zkvm
+Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3533;;;none;;;2026-12-22;;;proofs/zkvm,security
+Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3532;;;none;;;2026-12-22;;;post-quantum,proofs
+HCTR4: An Inverse-Free Paradigm for Tweakable Enciphering;;;Peng Wang, Chong Ding, Jiwu Jing, Yuewu Wang;;;2026/3529;;;none;;;2026-12-22;;;security
+Variable Length Block Cipher Based on p-adic Continued Fractions;;;Manvi Upadhyay, Manoj Choudhuri, Ram Narayan Yadav;;;2026/3526;;;none;;;2026-12-22;;;security
+Shannon Rate Seeded Codes from Indistinguishability Obfuscation;;;Jesko Dujmovic, George Lu, Jad Silbak, Daniel Wichs;;;2026/3523;;;none;;;2026-12-22;;;post-quantum,security
+Rounding the Security in HAETAE’s Hyperball Sampler;;;Hyeongmin Choe, Julien Devevey;;;2026/3515;;;none;;;2026-12-21;;;post-quantum,security
+Structure-Preserving Signatures on Equivalence Classes from Standard Assumptions via Trapdoor Testing;;;Omid Mir, Octavio Perez-Kempner, Daniel Slamanig;;;2026/3514;;;none;;;2026-12-21;;;security
+Wrap-Around Attacks on Private Neural Network Inference;;;Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang;;;2026/3508;;;none;;;2026-12-21;;;security
+HyperFold: Field-Agnostic Multilinear Polynomial Commitments from High-Arity Foldable Codes;;;Yuhao Jia, Zhe Li, Chaoping Xing, Yizhou Yao, Chen Yuan, Jielong Zhang;;;2026/3506;;;none;;;2026-12-21;;;proofs/iop/hash,proofs/pcs/hash
+Certified List Decoding for Compact Lattice KEMs;;;Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren;;;2026/3502;;;none;;;2026-12-21;;;post-quantum,security
+SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies;;;Paulo L. Barreto, Dustin Ray;;;2026/3500;;;none;;;2026-12-21;;;post-quantum,security
+Approaching Capacity in Reed–Solomon IOPs with a Single Rabin Fingerprint;;;Matteo Frigo, abhi shelat;;;2026/3494;;;none;;;2026-12-21;;;proofs/iop
+A Geometric Approach to Provable Security in Symmetric Primitives;;;Chongxu Ren, Chun Guo, Hongbo Yu;;;2026/3489;;;none;;;2026-12-20;;;security
 CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures;;;Tran Ngo, Edoardo Persichetti, Freeman Slaughter;;;2026/3482;;;none;;;2026-12-19;;;post-quantum,proofs,security
 Pluggable Anonymous Credentials;;;Jan Bobolz, Jesus Diaz, Markulf Kohlweiss, Meghna Sengupta;;;2026/3479;;;none;;;2026-12-19;;;proofs/applications
 Binary Jolt: Fast Post-Quantum Proofs for RISC-V over Binary Fields;;;Quang Dao, Alberto Centelles Hidalgo, Michael Zhu, Markos Gheorgiades, Andrew Tretyakov, Alexander Frolov, Justin Thaler;;;2026/3477;;;none;;;2026-12-19;;;post-quantum,proofs/iop,proofs/zkvm,security
@@ -594,7 +616,7 @@ NAIBI: Binding Reconciliation KEMs and Ephemeral Key Agreement over Non-Split Co
 Beyond Blockchain Ballots: UC-Secure Layer-2 Voting and Governance;;;Raghav Bhaskar, Pooya Farshim, Matthias Fitzi, Aggelos Kiayias;;;2026/1521;;;none;;;2026-07-24;;;security
 STEBR: A Timed-Erasure, Threshold-Gated Backup Ratchet;;;Shaurya Pratap Singh;;;2026/1513;;;none;;;2026-07-24;;;security
 Quantum Lazy Sampling and Path Recording for Any Group;;;Ben Foxman, Alex Lombardi, Fermi Ma, Barak Nehoran, John Wright;;;2026/1510;;;none;;;2026-07-23;;;security
-ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets;;;Vincenzo Botta, Michal Pospieszalski, Emanuele Ragnoli, Justus Ranvier;;;2026/1508;;;none;;;2026-07-23;;;post-quantum,proofs/snark/group,proofs/zkvm,security
+ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets;;;Vincenzo Botta, Michal Pospieszalski, Emanuele Ragnoli, Justus Ranvier;;;2026/1508;;;none;;;2026-07-23;;;post-quantum,proofs/snark/group,security
 SM4th and uBlockith: VOLE-based Post-Quantum Signature Schemes from Chinese Block Ciphers;;;Weihan Li, Yuchen Wang, Zhelei Zhou, Cheng Hong, Tao Wei;;;2026/1506;;;none;;;2026-07-23;;;post-quantum,proofs/zk-protocols
 How to Define Expected Quantum Polynomial-Time Zero Knowledge Simulation;;;Zhengnan Lai, Nicholas Spooner, Max Tromanhauser;;;2026/1500;;;none;;;2026-07-22;;;post-quantum,proofs
 Bob DyLean: A Framework for the Symbolic Analysis of Cryptographic Protocols in Lean;;;Théophile Wallez, Cas Cremers;;;2026/1493;;;none;;;2026-07-21;;;formal,post-quantum,security
