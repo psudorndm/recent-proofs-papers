@@ -1,3 +1,7 @@
+Program Synthesis from Hidden Test Suites;;;Zunchen Huang;;;2612.38844;;;none;;;2026-12-23;;;proofs
+Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access;;;Nazmus Salehin Sammo;;;2612.38273;;;none;;;2026-12-23;;;formal,post-quantum
+LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds;;;Khadijeh Bagheri, Hassan Khodaiemehr, Chen Feng;;;2612.38191;;;none;;;2026-12-23;;;formal,post-quantum,proofs/iop/lattice,proofs/pcs/lattice
+Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs;;;Mohammad M Maheri, Alberto Centelles Hidalgo, Hamed Haddadi, Alex Davidson;;;2612.38128;;;none;;;2026-12-23;;;proofs/iop,proofs/snark
 hierPSI: Privacy-Preserving Threat Intelligence Sharing via Hierarchical Private Set Intersection;;;Muhamad Felemban;;;2612.36328;;;none;;;2026-12-22;;;security
 Quantum Bitcoin: Quantum Work with Classical Verification;;;Mohammed Barhoush, Ramis Movassagh;;;2612.36291;;;none;;;2026-12-22;;;post-quantum,security
 Gravity as a side channel in quantum key distribution;;;Moustafa Ismail, David Mattingly;;;2612.35934;;;none;;;2026-12-21;;;security
