@@ -1,3 +1,7 @@
+Classical Obfuscation of Quantum Channels;;;Atul Mantri;;;2612.41419;;;none;;;2026-12-24;;;post-quantum,security
+A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking;;;Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An, Tan Le-Nhat, Khuong Nguyen-An;;;2612.41413;;;none;;;2026-12-24;;;formal,post-quantum,proofs/zk-protocols/group,security
+A Superquadratic Quantum Speedup in the Random Oracle Model;;;Andrew M. Childs, Amin Shiraz Gilani;;;2612.41299;;;none;;;2026-12-24;;;security
+Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification;;;Md Shah Imran Shovon, Shuvagata Saha, Farimah Farahmandi, Mark Tehranipoor;;;2612.39932;;;none;;;2026-12-23;;;formal
 Program Synthesis from Hidden Test Suites;;;Zunchen Huang;;;2612.38844;;;none;;;2026-12-23;;;proofs
 Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access;;;Nazmus Salehin Sammo;;;2612.38273;;;none;;;2026-12-23;;;formal,post-quantum
 LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds;;;Khadijeh Bagheri, Hassan Khodaiemehr, Chen Feng;;;2612.38191;;;none;;;2026-12-23;;;formal,post-quantum,proofs/iop/lattice,proofs/pcs/lattice

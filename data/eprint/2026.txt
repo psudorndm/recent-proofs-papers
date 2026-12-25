@@ -1,3 +1,15 @@
+Iris: Asymmetric Two-Party ML-DSA Protocol;;;Li Yao, Zhenkai Hu, Haofei Wang, Kang Yang, Yu Yu;;;2026/3589;;;none;;;2026-12-23;;;post-quantum,security
+Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography;;;Haoxing Lin;;;2026/3588;;;none;;;2026-12-23;;;security
+Birds of a Feather Fold Together;;;Prashanth Ramakrishna;;;2026/3585;;;none;;;2026-12-23;;;formal,post-quantum,proofs/pcs/code,proofs/pcs/hash,proofs/pcs/lattice,proofs/zkvm
+Optimal Lower Bounds for the Security Loss of Rewinding Reductions;;;Thomas Attema, Julia Kastner, Lisa Kohl, Joost van der Laan;;;2026/3584;;;none;;;2026-12-23;;;security
+Omelette: Hash-Based Aggregate Signatures without Polynomial Commitments;;;Sunghyeon Jo;;;2026/3581;;;none;;;2026-12-23;;;post-quantum,proofs/iop/hash,proofs/pcs/hash,proofs/snark/hash,security
+Composable and Quantum-Secure Verifiable Random Functions;;;Christian Badertscher, Varun Maram, Alexander Russell;;;2026/3580;;;none;;;2026-12-23;;;post-quantum,security
+Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3576;;;none;;;2026-12-23;;;post-quantum,security
+TruePix: Fast and Memory-Efficient Zero-Knowledge Authentication for Images and Videos;;;Li Liu, Puwen Wei, Yunyan Zou, Zhuoran Ji, Yuncong Zhang, Jinhan You, Jingru Deng, Jiapeng Wang, Haibo Zhou;;;2026/3575;;;none;;;2026-12-23;;;post-quantum,proofs/iop
+Gust: Rate-Shifting Polynomial Commitments from General Linear Codes;;;Yuhao Jia, Chaoping Xing, Chen Yuan, Jielong Zhang;;;2026/3570;;;none;;;2026-12-23;;;post-quantum,proofs/iop/code,proofs/iop/hash,proofs/pcs/code,proofs/pcs/hash
+SMAP: Content Moderation for E2EE Messaging with Transparency and Robustness;;;Rintaro Inagaki, Riku Mochizuki, Kosei Akama, Ryosuke Abe, Shigeya Suzuki;;;2026/3566;;;none;;;2026-12-23;;;proofs
+Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3562;;;none;;;2026-12-23;;;post-quantum,security
+zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3561;;;none;;;2026-12-23;;;post-quantum,proofs
 RaCSS: A Rank-CVE Signature Scheme;;;Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter;;;2026/3556;;;none;;;2026-12-23;;;post-quantum,proofs/zk-protocols,security
 Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption;;;Shafik Nassar;;;2026/3555;;;none;;;2026-12-23;;;post-quantum,proofs/snark/lattice
 Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds;;;Agni Datta;;;2026/3554;;;none;;;2026-12-22;;;security
