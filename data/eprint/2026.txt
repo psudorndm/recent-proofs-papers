@@ -1,3 +1,16 @@
+zk8: Efficient zero-knowledge proofs for byte circuits;;;Zile Huang, Zachary DeStefano, Michael Walfish;;;2026/3620;;;none;;;2026-12-24;;;proofs/iop,proofs/snark
+Does Clock Boost Favor the Attacker? Frequency Sensitivity of VDF and Proof-of-Work Client Puzzles;;;Orya Gaon, Itamar Levi;;;2026/3615;;;none;;;2026-12-24;;;security
+A QROM security proof of (a variant of) SQIsign;;;Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis;;;2026/3614;;;none;;;2026-12-24;;;post-quantum,proofs/zk-protocols,security
+LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2026/3612;;;none;;;2026-12-24;;;formal,post-quantum
+NADIR: Practical Two-Pairing zk-SNARKs with Proofs of Two $\mathbb{G}_1$ Elements and One Field Element;;;Peimin Gao, Yuxi Xue, Man Ho Au;;;2026/3611;;;none;;;2026-12-24;;;proofs/snark/group,security
+Implicit Certificates from Message-Recoverable FALCON;;;Ga Hee Hong, Jonghyun Kim, Jong Hwan Park;;;2026/3607;;;none;;;2026-12-24;;;post-quantum,security
+VAMOS: Improving VOLEitH Arithmetic Mixing with Only Standard Assumptions;;;Mengling Liu, Peimin Gao, Man Ho Au, Vladimir Kolesnikov, Yibin Yang;;;2026/3603;;;none;;;2026-12-24;;;proofs/zk-protocols
+SZK = PZK with Expected-Time Simulation;;;Lior Rotem;;;2026/3600;;;none;;;2026-12-23;;;proofs
+On the Power of Indistinguishability Obfuscation, One-Way Functions, and Worst-Case Hardness;;;Kaniuar Bacho, Alexandru Cojocaru, Ryo Nishimaki, Takashi Yamakawa;;;2026/3599;;;none;;;2026-12-23;;;post-quantum,security
+BN254 Below 68 Bits;;;Raullen Chai, Xinxin Fan;;;2026/3598;;;none;;;2026-12-23;;;proofs/applications,proofs/pcs/group,proofs/snark/group
+On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles;;;Geoffroy Couteau, Francesco Migliaro;;;2026/3597;;;none;;;2026-12-23;;;post-quantum,proofs,security
+Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs;;;Vincenzo Botta, Emanuele Ragnoli;;;2026/3591;;;none;;;2026-12-23;;;post-quantum,proofs/iop/hash,proofs/snark/hash,proofs/zk-protocols/hash,security
+Fixed-Depth Lucas Primality Testing with Near-MR Soundness;;;ChihYun Chuang, IHung Hsu;;;2026/3590;;;none;;;2026-12-23;;;proofs
 Iris: Asymmetric Two-Party ML-DSA Protocol;;;Li Yao, Zhenkai Hu, Haofei Wang, Kang Yang, Yu Yu;;;2026/3589;;;none;;;2026-12-23;;;post-quantum,security
 Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography;;;Haoxing Lin;;;2026/3588;;;none;;;2026-12-23;;;security
 Birds of a Feather Fold Together;;;Prashanth Ramakrishna;;;2026/3585;;;none;;;2026-12-23;;;formal,post-quantum,proofs/pcs/code,proofs/pcs/hash,proofs/pcs/lattice,proofs/zkvm
@@ -29,7 +42,7 @@ Variable Length Block Cipher Based on p-adic Continued Fractions;;;Manvi Upadhya
 Shannon Rate Seeded Codes from Indistinguishability Obfuscation;;;Jesko Dujmovic, George Lu, Jad Silbak, Daniel Wichs;;;2026/3523;;;none;;;2026-12-22;;;post-quantum,security
 Rounding the Security in HAETAE’s Hyperball Sampler;;;Hyeongmin Choe, Julien Devevey;;;2026/3515;;;none;;;2026-12-21;;;post-quantum,security
 Structure-Preserving Signatures on Equivalence Classes from Standard Assumptions via Trapdoor Testing;;;Omid Mir, Octavio Perez-Kempner, Daniel Slamanig;;;2026/3514;;;none;;;2026-12-21;;;security
-Wrap-Around Attacks on Private Neural Network Inference;;;Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang;;;2026/3508;;;none;;;2026-12-21;;;security
+Wrap-Around Attacks on Private Neural Network Inference;;;Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang;;;2026/3508;;;none;;;2026-12-21;;;proofs,security
 HyperFold: Field-Agnostic Multilinear Polynomial Commitments from High-Arity Foldable Codes;;;Yuhao Jia, Zhe Li, Chaoping Xing, Yizhou Yao, Chen Yuan, Jielong Zhang;;;2026/3506;;;none;;;2026-12-21;;;proofs/iop/hash,proofs/pcs/hash
 Certified List Decoding for Compact Lattice KEMs;;;Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren;;;2026/3502;;;none;;;2026-12-21;;;post-quantum,security
 SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies;;;Paulo L. Barreto, Dustin Ray;;;2026/3500;;;none;;;2026-12-21;;;post-quantum,security
