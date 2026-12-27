@@ -1,3 +1,10 @@
+A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition;;;Zihan Liu;;;2026/3637;;;none;;;2026-12-25;;;post-quantum,security
+Two-Scalar Signatures from DDH in the Standard Model;;;Renas Bacho, Eike Kiltz, Aysan Nishaburi;;;2026/3636;;;none;;;2026-12-25;;;security
+Predicate Inner Product Functional Encryption from Ring Learning with Errors;;;Uddipana Dowerah, Subhranil Dutta, Shahid Raza;;;2026/3632;;;none;;;2026-12-25;;;post-quantum,security
+Trustworthy agents via formally specified deterministic cryptographic guardrails and audits;;;Murdoch J. Gabbay;;;2026/3626;;;none;;;2026-12-25;;;formal,proofs/zkvm
+PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE;;;Mohith Krishna Mahesh, Sankari M, Akshay R;;;2026/3624;;;none;;;2026-12-25;;;post-quantum,security
+Ariadne: Fuzzy PSI Secure Against Both Parties;;;Riddhiman Dutta Roy, Arpita Patra;;;2026/3623;;;none;;;2026-12-25;;;security
+BORA: Bulk Zero-Knowledge Discharging of Regex Collections via Tiered Approximation (Extended Version);;;Xiang Fu, Chengru Zhang;;;2026/3622;;;none;;;2026-12-25;;;proofs/snark
 zk8: Efficient zero-knowledge proofs for byte circuits;;;Zile Huang, Zachary DeStefano, Michael Walfish;;;2026/3620;;;none;;;2026-12-24;;;proofs/iop,proofs/snark
 Does Clock Boost Favor the Attacker? Frequency Sensitivity of VDF and Proof-of-Work Client Puzzles;;;Orya Gaon, Itamar Levi;;;2026/3615;;;none;;;2026-12-24;;;security
 A QROM security proof of (a variant of) SQIsign;;;Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis;;;2026/3614;;;none;;;2026-12-24;;;post-quantum,proofs/zk-protocols,security
@@ -116,7 +123,7 @@ Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme;;;Amir
 Algebraic Cryptanalysis of ZK-Friendly Hash Function Polocolo;;;Bo Xu, Xingwei Ren, Yongqiang Li, Ya Han, Mingsheng Wang;;;2026/3278;;;none;;;2026-12-09;;;proofs/snark
 EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging;;;Katina Thongvong, Nektarios Georgios Tsoutsos;;;2026/3269;;;none;;;2026-12-09;;;formal,post-quantum
 Quantum Cryptography without Entanglement;;;Minki Hhan, Tomoyuki Morimae, Keita Xagawa;;;2026/3268;;;none;;;2026-12-09;;;security
-Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver;;;Valerii Matkivskyi;;;2026/3265;;;none;;;2026-12-08;;;formal,post-quantum
+Where the Cycles Go: SLH-DSA Verification on ESP32 Microcontrollers and the Cost of the Hash Interface;;;Valerii Matkivskyi;;;2026/3265;;;none;;;2026-12-08;;;formal,post-quantum
 FastBool: Efficient Booleanity Checking via Structured Modular Projections;;;Quang Dao;;;2026/3264;;;none;;;2026-12-08;;;formal,proofs/iop,proofs/snark
 Witness Semantic Security and the Size of Exceptional Challenge Sets;;;Aleck Nash;;;2026/3261;;;none;;;2026-12-08;;;formal
 OpenAC+: Generalized Predicates, Issuer Hiding and Revocation for Transparent Anonymous Credentials;;;Vivian Plasencia, Vikas Rushi, Moven Tsai, Hy Ngo;;;2026/3256;;;none;;;2026-12-08;;;proofs/applications
@@ -433,6 +440,7 @@ Rethinking Zero-Knowledge TLS: Proof of Protocol Execution and the Reclaim Proto
 Static Group Signature with Post-Compromise Accountability;;;Kyosuke Yamashita;;;2026/2184;;;none;;;2026-09-23;;;proofs/zk-protocols,security
 Vespa: Efficient Secure Aggregation with Integrity Defense under Server Privacy;;;Jia Hu, Hongwei Li, Meng Hao, Hanxiao Chen, Pengzhi Xing, Wenbo Jiang, Dongxiao Liu, Haiyang Xue, Robert H. Deng;;;2026/2183;;;none;;;2026-09-23;;;proofs
 $\mathsf{Rotor}$: SNARKs for Power-of-Two Rings;;;Chongrong Li, Yun Li, Pengfei Zhu, Zhechen Li, Michael Dong, Alan Li, Yuncong Hu;;;2026/2175;;;none;;;2026-09-23;;;proofs/iop/code,proofs/iop/hash,proofs/pcs/code,proofs/pcs/hash,proofs/snark/code,proofs/snark/hash
+Blind Spots in Blind Signatures: A Security Analysis of Keyset-Claim Attacks in Deployed Chaumian Ecash;;;Yuchang Zhang, Yu Cheng;;;2026/2174;;;none;;;2026-09-23;;;proofs
 Switch Commitments by Coincidence: Confidential Transactions Were Quantum-Upgradable All Along;;;Yevhen Hrubiian, Mykyta Redko, Tim Ruffing;;;2026/2173;;;none;;;2026-09-23;;;post-quantum,security
 New Applications of RSA;;;Yao-Ching Hsieh, Abhishek Jain, Brent Waters;;;2026/2167;;;none;;;2026-09-23;;;security
 Argo: Leaking a Secret from an Invalid Groth16 Proof;;;Liam Eagen, Ying Tong Lai;;;2026/2165;;;none;;;2026-09-23;;;proofs/snark/group,security
@@ -657,6 +665,7 @@ Mu-qt-PEGASIS: Interactive Aggregate Signatures from Effective Isogenies in the 
 A Complexity-Theoretic Approach to Proofs of Space;;;Marshall Ball, Jiaxin Guan;;;2026/1470;;;none;;;2026-07-18;;;proofs/snark/hash,security
 MULTILINEAR POLYNOMIALS VIA TREE-BASED CIRCUIT AND THE SUMCHECK PROTOCOL;;;ALI MKHIDA, Adil Iguider;;;2026/1469;;;none;;;2026-07-18;;;proofs/iop
 Optimal Distributed Monotone-Policy Encryption for DNFs and More from Lattices;;;Jeffrey Champion, David J. Wu;;;2026/1464;;;none;;;2026-07-17;;;post-quantum,security
+Structural and Practical Cryptanalysis of GRAFHEN;;;Jules Dumezy;;;2026/1460;;;none;;;2026-07-17;;;security
 Hybrid hash function based on the DLP and SIS problems;;;Dimitri Koshelev, Francesc Sebé;;;2026/1459;;;none;;;2026-07-17;;;post-quantum,security
 Batched Attribute-Based Encryption from Bilinear Pairings;;;Ramprasad Sarkar, Shayeef Murshid, Mriganka Mandal;;;2026/1454;;;none;;;2026-07-16;;;security
 Celer: A Lookup Argument for Large-Scale Queries;;;Wenjie Qu, Yanpei Guo, Zhen Xuan, Xuanming Liu, Jiaheng Zhang;;;2026/1453;;;none;;;2026-07-16;;;proofs/iop,proofs/snark
