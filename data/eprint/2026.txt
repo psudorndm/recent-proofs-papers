@@ -49,6 +49,7 @@ Variable Length Block Cipher Based on p-adic Continued Fractions;;;Manvi Upadhya
 Shannon Rate Seeded Codes from Indistinguishability Obfuscation;;;Jesko Dujmovic, George Lu, Jad Silbak, Daniel Wichs;;;2026/3523;;;none;;;2026-12-22;;;post-quantum,security
 Rounding the Security in HAETAE’s Hyperball Sampler;;;Hyeongmin Choe, Julien Devevey;;;2026/3515;;;none;;;2026-12-21;;;post-quantum,security
 Structure-Preserving Signatures on Equivalence Classes from Standard Assumptions via Trapdoor Testing;;;Omid Mir, Octavio Perez-Kempner, Daniel Slamanig;;;2026/3514;;;none;;;2026-12-21;;;security
+Two-Sided Full-Round Erasure on Poseidon2: Collision, Preimage, Gröbner-Basis, and Fiat-Shamir Correlation Intractability Attacks on Poseidon2-256, Poseidon2-64, and Poseidon2-31;;;Chucheng Xiang;;;2026/3510;;;https://github.com/xccElephant/poseidon2-two-sided-erasure;;;2026-12-21;;;post-quantum,proofs/iop,proofs/zk-protocols
 Wrap-Around Attacks on Private Neural Network Inference;;;Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang;;;2026/3508;;;none;;;2026-12-21;;;proofs,security
 HyperFold: Field-Agnostic Multilinear Polynomial Commitments from High-Arity Foldable Codes;;;Yuhao Jia, Zhe Li, Chaoping Xing, Yizhou Yao, Chen Yuan, Jielong Zhang;;;2026/3506;;;none;;;2026-12-21;;;proofs/iop/hash,proofs/pcs/hash
 Certified List Decoding for Compact Lattice KEMs;;;Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren;;;2026/3502;;;none;;;2026-12-21;;;post-quantum,security
