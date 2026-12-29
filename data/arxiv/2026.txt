@@ -1,3 +1,9 @@
+Agentic AI in System-on-Chip Design and Verification: A Survey;;;Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang, Christophe Bobda;;;2612.44367;;;none;;;2026-12-28;;;formal
+SAT-based Polly Cracker Schemes;;;Sebastian E. Schmittner;;;2612.44002;;;https://github.com/Echsecutor/kryptoSAT/releases/tag/v2.0.0;;;2026-12-27;;;proofs
+Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser;;;Manuel Herrador;;;2612.42945;;;https://github.com/PacifAIst/postqnet;;;2026-12-26;;;formal,post-quantum
+CrossRead: Verifying Both Sides of an Update in Private Set Intersection;;;Zhiyi Li, Tianpei Lu, Zhan Qin, Yuejin Du, Kui Ren;;;2612.42861;;;none;;;2026-12-26;;;security
+ScalePSI: Maliciously Secure Authenticated Circuit-PSI with Hidden Intersection Cardinality;;;Zhiyi Li, Tianpei Lu, Zhan Qin, Yuejin Du, Kui Ren;;;2612.41783;;;https://github.com/litchi-leeDUT/ScalePSI;;;2026-12-25;;;formal,security
+Safexten: Generating Zero-Knowledge Proofs for Browser Extension Safety;;;Diya Krishnan, Sarah Scheffler;;;2612.41586;;;none;;;2026-12-24;;;proofs/snark
 Classical Obfuscation of Quantum Channels;;;Atul Mantri;;;2612.41419;;;none;;;2026-12-24;;;post-quantum,security
 A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking;;;Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An, Tan Le-Nhat, Khuong Nguyen-An;;;2612.41413;;;none;;;2026-12-24;;;formal,post-quantum,proofs/zk-protocols/group,security
 A Superquadratic Quantum Speedup in the Random Oracle Model;;;Andrew M. Childs, Amin Shiraz Gilani;;;2612.41299;;;none;;;2026-12-24;;;security
@@ -70,7 +76,7 @@ Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools;;;Md Nazrul
 Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs;;;Sabrina Tabassum, Hassan Jameel Asghar;;;2611.35549;;;none;;;2026-11-26;;;proofs/pcs
 Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems;;;Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Brandon Reagen;;;2611.35448;;;none;;;2026-11-26;;;proofs
 Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;none;;;2026-11-25;;;post-quantum,proofs/applications,proofs/snark/hash,proofs/snark/lattice
-FlashProve-Next: Verifiable Inference for Production LLM APIs;;;Liang Song;;;2611.33741;;;https://github.com/s-JoL/FlashProve-Next;;;2026-11-25;;;formal,proofs/applications
+FlashProve-Serve: Bringing Verifiable Inference to Real-World LLM APIs;;;Liang Song;;;2611.33741;;;https://github.com/s-JoL/FlashProve-Serve;;;2026-11-25;;;proofs/applications,proofs/zkvm
 Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;none;;;2026-11-25;;;post-quantum,security
 Small Leaks Sink Great Ships: Automated Analysis of Protocols That Tolerate Low-Entropy Keys;;;Yongkang Xiao, Jing Chen, Min Shi, Kun He, Mei Wang, Ruiying Du;;;2611.33595;;;none;;;2026-11-25;;;formal
 Merkle Trees Minimize Verifier Complexity in the ROM;;;Miranda Christ, Oliver Korten, Tal Malkin, Noam Mazor, Shyamal Patel;;;2611.33508;;;none;;;2026-11-24;;;proofs/snark/hash,security
