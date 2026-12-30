@@ -862,7 +862,7 @@ From Blind to Oblivious Identity-Based Encryption: A Generic Compiler and Instan
 Merces: Confidential Token Transfers via MPC and CoSNARKs;;;Daniel Escudero, Florian Lugstein, Christian Rechberger, Verena Schröppel, Roman Walch;;;2026/850;;;none;;;2026-04-30;;;proofs/applications,proofs/snark/group,security
 Lattice Group Signatures, Revisited;;;Paul Delhom, Pierre-Alain Fouque, Corentin Jeudy, Olivier Sanders;;;2026/847;;;none;;;2026-04-30;;;post-quantum,proofs
 A Survey on Security Reductions in Post-Quantum Cryptography;;;Thomas Attema, Ronald Cramer, Serge Fehr, Yu-Hsuan Huang, Bor de Kock, Jana Sotáková;;;2026/846;;;none;;;2026-04-30;;;post-quantum,security
-MPlookup: A Quasilinear Multi-Party Lookup Argument in Collaborative zkSNARKs via Four Sorts and a Multi-Point Evaluation;;;Huayi Qi, Tingchuang Zhang, Zhijun Li, Minghui Xu, Xiuzhen Cheng, Chao Zhang;;;2026/844;;;none;;;2026-04-30;;;proofs/snark,proofs/zkvm
+MPlookup: A Quasilinear Multi-Party Lookup Argument in Collaborative zkSNARKs via Four Sorts and a Multi-Point Evaluation;;;Huayi Qi, Tingchuang Zhang, Yufei Duan, Zhijun Li, Minghui Xu, Xiuzhen Cheng, Chao Zhang;;;2026/844;;;none;;;2026-04-30;;;proofs/snark,proofs/zkvm
 Efficient Fair Data Exchange without In-Circuit Public-Key Operations;;;Dongwook Kim, Jihye Kim, Hyunok Oh;;;2026/843;;;none;;;2026-04-30;;;proofs/pcs/code,proofs/pcs/group,security
 Fault Injection Attacks Against zkSTARKs;;;Alexander Dalton, Markus Schofnegger, Daniel Page;;;2026/835;;;none;;;2026-04-28;;;proofs/snark/hash
 LockMeld: A Privacy-Preserving Cross-Chain Protocol for Confidential, Account-Based Blockchains;;;Hanqing Huang, Chenke Wang, Yu Long, Xian Xu, Dawu Gu;;;2026/831;;;none;;;2026-04-28;;;security

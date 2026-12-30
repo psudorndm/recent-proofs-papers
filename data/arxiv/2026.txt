@@ -1,3 +1,7 @@
+Quantum polarization in the full natural regime;;;Yupan Liu;;;2612.46995;;;none;;;2026-12-29;;;proofs
+More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem;;;Jonathan Katz;;;2612.46855;;;none;;;2026-12-29;;;post-quantum,proofs/zk-protocols/lattice
+Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2612.46710;;;none;;;2026-12-29;;;post-quantum,proofs/snark/lattice
+Anonymous Authorization and Multilevel Delegation for Autonomous Agents;;;Zhi Lu, Da Kuang;;;2612.46407;;;none;;;2026-12-29;;;proofs/snark/group,security
 Agentic AI in System-on-Chip Design and Verification: A Survey;;;Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang, Christophe Bobda;;;2612.44367;;;none;;;2026-12-28;;;formal
 SAT-based Polly Cracker Schemes;;;Sebastian E. Schmittner;;;2612.44002;;;https://github.com/Echsecutor/kryptoSAT/releases/tag/v2.0.0;;;2026-12-27;;;proofs
 Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser;;;Manuel Herrador;;;2612.42945;;;https://github.com/PacifAIst/postqnet;;;2026-12-26;;;formal,post-quantum
