@@ -1,3 +1,22 @@
+How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK;;;Chris Peikert;;;2026/3712;;;none;;;2026-12-30;;;proofs
+SoK: Post-Quantum Electronic Voting;;;Diego F. Aranha, Caroline Sandsbråten, Tjerand Silde;;;2026/3709;;;none;;;2026-12-30;;;post-quantum,proofs/applications
+The Privacy We Lost: On Deniability in FIDO2/WebAuthn;;;Maksymilian Gorski, Lucjan Hanzlik, Pramath Subramanian;;;2026/3701;;;none;;;2026-12-30;;;proofs
+Practical code-based cryptosystems with a search-to-decision reduction;;;Felix Frelot, Philippe Gaborit, Gilles Zémor;;;2026/3698;;;none;;;2026-12-30;;;post-quantum,security
+Two-Round Lattice-Based Threshold Signatures with Single-Column Dual Simulation;;;Bingqian Liu, Liming Gao, Xianhui Lu, Wenfei Qian;;;2026/3695;;;none;;;2026-12-30;;;post-quantum,security
+A Direct $k$-out-of-$n$ Oblivious Transfer Protocol with Newton-Basis Queries and Forward-Difference Evaluation;;;Dongjing Jia, Xiaodong Li;;;2026/3693;;;none;;;2026-12-30;;;security
+A Tight Bucket-Capacity Analysis of Online Path ORAM Expansion;;;Xinle Cao, Menghong Li, Shuyuan Zheng;;;2026/3691;;;none;;;2026-12-30;;;formal
+Correlations in HQC Decryption Noise: Weak Keys and Gaps in DFR Models;;;Kirill Vedenev;;;2026/3689;;;none;;;2026-12-30;;;post-quantum,security
+Generic Signatures with Post-Compromise Accountability;;;Haotian Yin, Jie Zhang, Eng Gee Lim;;;2026/3686;;;none;;;2026-12-30;;;post-quantum,security
+Decoding-Enforced Verification in Code-Based Digital Signatures;;;Farshid Haidary Makoui, Alagan Anpalagan, Ali Miri, Aaron T. Guliver;;;2026/3677;;;none;;;2026-12-30;;;post-quantum,security
+Atomic Payments for zkSNARKs as a Service;;;Aarushi Goel, Samipa Samanta, Sruthi Sekar, Sri AravindaKrishnan Thyagarajan;;;2026/3674;;;none;;;2026-12-30;;;proofs/applications,proofs/snark/group
+Efficient and Compact Full-Domain Functional Bootstrapping via Subring Folding;;;Han Xia, Mingsheng Wang;;;2026/3672;;;none;;;2026-12-30;;;security
+Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain;;;Navid Azimi;;;2026/3669;;;none;;;2026-12-30;;;post-quantum,security
+Trust, but Verify! Proofs of Authorized Data Lineage in Two-layer Exchange-assisted Data Marketplaces;;;Xinyu He, Yaqing Song, Yuan Zhang, Guomin Yang;;;2026/3667;;;none;;;2026-12-30;;;proofs/snark/group
+Finite One-Way to Hiding and Linear-Loss Fujisaki-Okamoto Reductions without QRAM;;;Jinrong Chen, Leqian Zheng, Rongmao Chen, Yi Wang, Haodong Jiang, Xinyi Huang;;;2026/3663;;;none;;;2026-12-30;;;post-quantum,security
+ERVoto: How Anonymous Is a Vote on a Public Ledger?;;;Niccolò Maria Pagano;;;2026/3660;;;none;;;2026-12-27;;;proofs
+Near-Capacity List-Decoding and Polynomial Commitment Schemes via Augmented and Projected Reed-Solomon Codes;;;Venkatesan Guruswami, Kai Zhe Zheng;;;2026/3654;;;none;;;2026-12-26;;;proofs/pcs/code,proofs/pcs/group,proofs/pcs/hash,proofs/snark/code,proofs/snark/group,proofs/snark/hash
+Secret-Key Pseudorandom Codes Outside Cryptomania;;;Shogo Yamada;;;2026/3643;;;none;;;2026-12-26;;;security
+Subspace-Packed Switching Networks for Boolean Permutation Constraints;;;Yuanju Wei, Xinxuan Zhang, Yi Deng;;;2026/3642;;;none;;;2026-12-26;;;proofs/iop,proofs/snark
 A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition;;;Zihan Liu;;;2026/3637;;;none;;;2026-12-25;;;post-quantum,security
 Two-Scalar Signatures from DDH in the Standard Model;;;Renas Bacho, Eike Kiltz, Aysan Nishaburi;;;2026/3636;;;none;;;2026-12-25;;;security
 Predicate Inner Product Functional Encryption from Ring Learning with Errors;;;Uddipana Dowerah, Subhranil Dutta, Shahid Raza;;;2026/3632;;;none;;;2026-12-25;;;post-quantum,security
