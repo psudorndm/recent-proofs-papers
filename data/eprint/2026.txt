@@ -1,3 +1,4 @@
+Key Recovery from Noise Refreshing in Diamond iO;;;Jiseung Kim, Changmin Lee;;;2026/3718;;;none;;;2026-12-31;;;post-quantum,security
 How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK;;;Chris Peikert;;;2026/3712;;;none;;;2026-12-30;;;proofs
 SoK: Post-Quantum Electronic Voting;;;Diego F. Aranha, Caroline Sandsbråten, Tjerand Silde;;;2026/3709;;;none;;;2026-12-30;;;post-quantum,proofs/applications
 The Privacy We Lost: On Deniability in FIDO2/WebAuthn;;;Maksymilian Gorski, Lucjan Hanzlik, Pramath Subramanian;;;2026/3701;;;none;;;2026-12-30;;;proofs
@@ -227,7 +228,7 @@ Threshold Hardened Derivation for BIP32-Style Wallets from the Hydra PRF;;;Cemre
 Pethoa: Dynamic Proofs of Assets for Hidden Address Sets on Account-Based Blockchains;;;Yangrui Zhou, Dongliang Cai, Yuxuan Chen, Liang Zhang, Haibin Kan;;;2026/2982;;;none;;;2026-11-22;;;proofs/applications
 SPAN: Privacy-Preserving Proofs of Sustained Aggregate Holdings in UTXO Privacy Pools;;;Zonglun Li, Xue Liu;;;2026/2978;;;none;;;2026-11-21;;;proofs/snark
 Praxis: Practical Witness Encryption for NP;;;David Tse, Nikhil Vanjani, Psi Vesely;;;2026/2971;;;none;;;2026-11-21;;;formal,post-quantum,proofs/snark/group,proofs/snark/lattice,security
-Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles Hidalgo, Justin Thaler, Markos Georghiades;;;2026/2970;;;none;;;2026-11-21;;;post-quantum,security
+Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles, Justin Thaler, Markos Georghiades;;;2026/2970;;;none;;;2026-11-21;;;post-quantum,security
 How to Hash and Commit Real Values with Dynamic Precision;;;Binyi Chen, Yilei Chen, Zhenghao Guan, Wenjie Li;;;2026/2962;;;none;;;2026-11-20;;;post-quantum,proofs/zk-protocols/hash,proofs/zk-protocols/lattice
 Post-Quantum Anonymous Credentials and Blind Signatures from ML-DSA;;;Thibauld Feneuil, Killian Provin, Matthieu Rivain;;;2026/2961;;;none;;;2026-11-20;;;post-quantum,proofs/applications,proofs/iop/hash,proofs/zk-protocols/hash
 Does Witness Indistinguishability Require Cryptography?;;;Gal Arnon, Noam Mazor, Rafael Pass, Jad Silbak;;;2026/2957;;;none;;;2026-11-19;;;proofs/snark
@@ -403,7 +404,7 @@ It Takes Two: Proofs of Work for Fiat–Shamir;;;Benedikt Bünz, Jessica Chen, Z
 Indistinguishability Lifting for Keyed Oracles, Compressed Ideal Cipher, and More Applications;;;Ritam Bhaumik, Yu-Hsuan Huang;;;2026/2324;;;none;;;2026-10-03;;;post-quantum,security
 Understanding Sigma Protocols via MPC-in-the-Head;;;Haiyang Xue;;;2026/2322;;;none;;;2026-10-03;;;proofs/zk-protocols/group
 Mechanized Proofs of ORAM Correctness, Security, and Failure Bounds;;;Manuel Barbosa, Gilles Barthe, Gustavo Delerue, Benjamin Gregoire, Pierre-Yves Strub, Xingyu Xie;;;2026/2321;;;none;;;2026-10-03;;;formal
-SPIN: Fast Codes for Correlation Generation and Polynomial Commitments;;;Stanislav Peceny, Rahul Rachuri, Srinivasan Raghuraman, Peter Rindal;;;2026/2317;;;none;;;2026-10-02;;;formal,proofs/pcs/code,proofs/pcs/hash
+SPIN: Fast Codes for Correlation Generation and Polynomial Commitments;;;Stanislav Peceny, Rahul Rachuri, Srinivasan Raghuraman, Peter Rindal;;;2026/2317;;;none;;;2026-10-02;;;proofs/pcs/code,proofs/pcs/hash
 Expander-Based Codes at the Gilbert–Varshamov Bound;;;Peter Rindal;;;2026/2315;;;none;;;2026-10-02;;;security
 An Input-Fed AES-Round Family for Fixed-Length Hashing;;;Peter Rindal;;;2026/2314;;;none;;;2026-10-02;;;security
 ECLIPSE: Strongly Unforgeable Isogeny Signatures from the Prime-Degree Variant of PRISM;;;Dustin Ray;;;2026/2312;;;none;;;2026-10-02;;;post-quantum,security

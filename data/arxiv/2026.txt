@@ -1,5 +1,7 @@
+General Tagging Framework for Quantum Key Distribution;;;Yule Su, Zhaokai Pan, Xiongfeng Ma;;;2612.50282;;;none;;;2026-12-31;;;security
+Quantum soundness of low-degree testing;;;Zhengfeng Ji, Xingjian Li, Thomas Vidick, Ziyi Xie;;;2612.50159;;;none;;;2026-12-31;;;proofs/iop
 Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication;;;Debora Comparin, Yonatan Arguello, Paul Sydney Orozco, Ward Duchamps, Viswanath S Chirravuri, Mike Smith, Antoine Larmanjat;;;2612.48473;;;https://github.com/a2aproject/experimental-ext-cratb-auth;;;2026-12-30;;;formal
-CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents;;;Mingzhao Zhu, Songlei Wang, Bingzhe Wu, Xiaohua Feng, Chaochao Chen;;;2612.47960;;;none;;;2026-12-30;;;formal
+CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents;;;Mingzhao Zhu, Songlei Wang, Bingzhe Wu, Xiaohua Feng, Chaochao Chen, Caibin Zhong;;;2612.47960;;;none;;;2026-12-30;;;formal
 $\mathrm{LIN\text{-}MIP}^*=\mathrm{RE}$ with Perfect Completeness and Optimal Communication;;;Haochen Xu;;;2612.47756;;;none;;;2026-12-30;;;proofs
 ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation;;;Tyler Cody;;;2612.47658;;;none;;;2026-12-30;;;proofs
 $\text{LIN-MIP}^* = \text{RE}$;;;Honghao Fu, Nengkun Yu, Xingjian Zhang, Tianrun Zhao;;;2612.47621;;;https://github.com/trzstony/BCS_Halting_Lean_4.36.0;;;2026-12-30;;;proofs/iop
